@@ -1,0 +1,54 @@
+id,name_ja,name_en,region,place,lon,lat,n02_operator,n02_lines
+tokyo-sta,東京駅,Tokyo Station,kanto,tokyo,139.76788,35.6811,東海旅客鉄道,東海道新幹線
+shinjuku-sta,新宿駅,Shinjuku Station,kanto,tokyo,139.70061,35.69011,東日本旅客鉄道,中央線
+asakusa-sta,浅草駅（東武）,Asakusa Station (Tobu),kanto,tokyo,139.79832,35.71198,東武鉄道,伊勢崎線
+shin-yokohama-sta,新横浜駅,Shin-Yokohama Station,kanto,yokohama,139.61719,35.50698,東海旅客鉄道,東海道新幹線
+odawara-sta,小田原駅,Odawara Station,kanto,odawara,139.15476,35.25621,東海旅客鉄道,東海道新幹線
+hakone-yumoto-sta,箱根湯本駅,Hakone-Yumoto Station,kanto,hakone,139.10395,35.23354,小田急箱根,鉄道線
+otsuki-sta,大月駅,Otsuki Station,chubu,otsuki,138.94215,35.61308,東日本旅客鉄道,中央線
+kawaguchiko-sta,河口湖駅,Kawaguchiko Station,chubu,kawaguchiko,138.76938,35.49798,富士山麓電気鉄道,河口湖線
+tobu-nikko-sta,東武日光駅,Tobu-Nikko Station,kanto,nikko,139.61993,36.74809,東武鉄道,日光線
+nikko-sta,JR日光駅,JR Nikko Station,kanto,nikko,139.6222,36.74739,東日本旅客鉄道,日光線
+narita-airport-sta,成田空港駅,Narita Airport Station,kanto,narita-airport,140.3863,35.76573,東日本旅客鉄道,成田線
+haneda-airport-t12-sta,羽田空港第1・第2ターミナル駅,Haneda Airport Terminal 1·2 Station,kanto,haneda-airport,139.78602,35.5498,京浜急行電鉄,空港線
+shizuoka-sta,静岡駅,Shizuoka Station,chubu,shizuoka,138.38968,34.97174,東海旅客鉄道,東海道新幹線
+nagoya-sta,名古屋駅,Nagoya Station,chubu,nagoya,136.88096,35.17075,東海旅客鉄道,東海道新幹線
+takayama-sta,高山駅,Takayama Station,chubu,takayama,137.2514,36.14069,東海旅客鉄道,高山線
+toyama-sta,富山駅,Toyama Station,chubu,toyama,137.21331,36.70144,西日本旅客鉄道,北陸新幹線
+kanazawa-sta,金沢駅,Kanazawa Station,chubu,kanazawa,136.64804,36.57792,西日本旅客鉄道,北陸新幹線
+tsuruga-sta,敦賀駅,Tsuruga Station,chubu,tsuruga,136.07792,35.64495,西日本旅客鉄道,北陸新幹線
+nagano-sta,長野駅,Nagano Station,chubu,nagano,138.18887,36.64281,東日本旅客鉄道,北陸新幹線
+matsumoto-sta,松本駅,Matsumoto Station,chubu,matsumoto,137.96463,36.23027,東日本旅客鉄道,篠ノ井線
+hakuba-sta,白馬駅,Hakuba Station,chubu,hakuba,137.8639,36.69601,東日本旅客鉄道,大糸線
+niigata-sta,新潟駅,Niigata Station,chubu,niigata,139.06175,37.91201,東日本旅客鉄道,上越新幹線
+kyoto-sta,京都駅,Kyoto Station,kansai,kyoto,135.75834,34.98461,東海旅客鉄道,東海道新幹線
+shin-osaka-sta,新大阪駅,Shin-Osaka Station,kansai,osaka,135.50009,34.73354,東海旅客鉄道,東海道新幹線
+osaka-sta,大阪駅,Osaka Station,kansai,osaka,135.49429,34.70255,西日本旅客鉄道,東海道線
+namba-sta,難波駅（南海）,Namba Station (Nankai),kansai,osaka,135.50225,34.66315,南海電気鉄道,南海本線
+gokurakubashi-sta,極楽橋駅,Gokurakubashi Station,kansai,koyasan,135.58206,34.23439,南海電気鉄道,高野線
+koyasan-sta,高野山駅,Koyasan Station,kansai,koyasan,135.57754,34.22774,南海電気鉄道,鋼索線
+kansai-airport-sta,関西空港駅,Kansai Airport Station,kansai,kansai-airport,135.2432,34.4359,西日本旅客鉄道,関西空港線
+nara-sta,JR奈良駅,JR Nara Station,kansai,nara,135.81885,34.6805,西日本旅客鉄道,関西線
+kintetsu-nara-sta,近鉄奈良駅,Kintetsu-Nara Station,kansai,nara,135.82785,34.68397,近畿日本鉄道,奈良線
+himeji-sta,姫路駅,Himeji Station,kansai,himeji,134.69122,34.82637,西日本旅客鉄道,山陽新幹線
+okayama-sta,岡山駅,Okayama Station,chugoku-shikoku,okayama,133.91797,34.66563,西日本旅客鉄道,山陽新幹線
+uno-sta,宇野駅,Uno Station,chugoku-shikoku,uno,133.95381,34.49509,西日本旅客鉄道,宇野線
+takamatsu-sta,高松駅,Takamatsu Station,chugoku-shikoku,takamatsu,134.04533,34.35056,四国旅客鉄道,予讃線
+hiroshima-sta,広島駅,Hiroshima Station,chugoku-shikoku,hiroshima,132.47517,34.39847,西日本旅客鉄道,山陽新幹線
+miyajimaguchi-sta,宮島口駅,Miyajimaguchi Station,chugoku-shikoku,miyajima,132.30272,34.31211,西日本旅客鉄道,山陽線
+shin-yamaguchi-sta,新山口駅,Shin-Yamaguchi Station,chugoku-shikoku,yamaguchi,131.39723,34.0933,西日本旅客鉄道,山陽新幹線
+kokura-sta,小倉駅,Kokura Station,kyushu,kitakyushu,130.88345,33.88712,西日本旅客鉄道,山陽新幹線
+hakata-sta,博多駅,Hakata Station,kyushu,fukuoka,130.42118,33.58957,九州旅客鉄道,九州新幹線
+yufuin-sta,由布院駅,Yufuin Station,kyushu,yufuin,131.35492,33.26245,九州旅客鉄道,久大線
+oita-sta,大分駅,Oita Station,kyushu,oita,131.6067,33.2326,九州旅客鉄道,日豊線
+beppu-sta,別府駅,Beppu Station,kyushu,beppu,131.50026,33.27947,九州旅客鉄道,日豊線
+kumamoto-sta,熊本駅,Kumamoto Station,kyushu,kumamoto,130.68869,32.79054,九州旅客鉄道,九州新幹線
+nagasaki-sta,長崎駅,Nagasaki Station,kyushu,nagasaki,129.86908,32.75244,九州旅客鉄道,西九州新幹線
+kagoshima-chuo-sta,鹿児島中央駅,Kagoshima-Chuo Station,kyushu,kagoshima,130.54103,31.58378,九州旅客鉄道,九州新幹線
+naha-airport-sta,那覇空港駅,Naha Airport Station,okinawa,naha,127.65229,26.20666,沖縄都市モノレール,沖縄都市モノレール線
+kenchomae-sta,県庁前駅,Kenchomae Station,okinawa,naha,127.67932,26.21439,沖縄都市モノレール,沖縄都市モノレール線
+sendai-sta,仙台駅,Sendai Station,tohoku,sendai,140.88216,38.26097,東日本旅客鉄道,東北新幹線
+shin-aomori-sta,新青森駅,Shin-Aomori Station,tohoku,aomori,140.69348,40.8278,東日本旅客鉄道,東北新幹線
+shin-hakodate-hokuto-sta,新函館北斗駅,Shin-Hakodate-Hokuto Station,hokkaido,hakodate,140.64865,41.90463,北海道旅客鉄道,北海道新幹線
+sapporo-sta,札幌駅,Sapporo Station,hokkaido,sapporo,141.34999,43.06837,北海道旅客鉄道,函館線
+new-chitose-airport-sta,新千歳空港駅,New Chitose Airport Station,hokkaido,new-chitose-airport,141.68079,42.78754,北海道旅客鉄道,千歳線

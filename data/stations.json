@@ -1,0 +1,1036 @@
+{
+  "meta": {
+    "publisher": "JapanTransportHub",
+    "url": "https://japantransporthub.com/japan-transport-map/",
+    "licence": "CC BY 4.0 (JapanTransportHub original compilation: selection, IDs, names, corridor grouping)",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
+    "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
+    "coordinateSource": {
+      "name": "MLIT National Land Numerical Information, Railway (N02), 2025 edition",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html",
+      "licence": "CC BY 4.0",
+      "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
+      "processing": "Station point = mean of the N02 platform segment vertices for the named operator/line."
+    },
+    "coastlineSource": {
+      "name": "Natural Earth 10m Admin 0 Countries (Japan)",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "licence": "Public domain",
+      "processing": "Douglas-Peucker 0.02°, islets below threshold dropped except the Nansei islands.",
+      "version": "5.1.1"
+    },
+    "geometry": "Schematic: straight segments between stations. Not track geometry, not a timetable.",
+    "dataCreated": "2026-12-12",
+    "dataChecked": "2026-12-13"
+  },
+  "stations": [
+    {
+      "id": "tokyo-sta",
+      "name": {
+        "ja": "東京駅",
+        "en": "Tokyo Station"
+      },
+      "region": "kanto",
+      "place": "tokyo",
+      "lon": 139.76788,
+      "lat": 35.6811,
+      "n02": {
+        "name": "東京",
+        "operator": "東海旅客鉄道",
+        "lines": [
+          "東海道新幹線"
+        ],
+        "groupCode": "003766"
+      }
+    },
+    {
+      "id": "shinjuku-sta",
+      "name": {
+        "ja": "新宿駅",
+        "en": "Shinjuku Station"
+      },
+      "region": "kanto",
+      "place": "tokyo",
+      "lon": 139.70061,
+      "lat": 35.69011,
+      "n02": {
+        "name": "新宿",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "中央線"
+        ],
+        "groupCode": "003700"
+      }
+    },
+    {
+      "id": "asakusa-sta",
+      "name": {
+        "ja": "浅草駅（東武）",
+        "en": "Asakusa Station (Tobu)"
+      },
+      "region": "kanto",
+      "place": "tokyo",
+      "lon": 139.79832,
+      "lat": 35.71198,
+      "n02": {
+        "name": "浅草",
+        "operator": "東武鉄道",
+        "lines": [
+          "伊勢崎線"
+        ],
+        "groupCode": "003522"
+      }
+    },
+    {
+      "id": "shin-yokohama-sta",
+      "name": {
+        "ja": "新横浜駅",
+        "en": "Shin-Yokohama Station"
+      },
+      "region": "kanto",
+      "place": "yokohama",
+      "lon": 139.61719,
+      "lat": 35.50698,
+      "n02": {
+        "name": "新横浜",
+        "operator": "東海旅客鉄道",
+        "lines": [
+          "東海道新幹線"
+        ],
+        "groupCode": "004501"
+      }
+    },
+    {
+      "id": "odawara-sta",
+      "name": {
+        "ja": "小田原駅",
+        "en": "Odawara Station"
+      },
+      "region": "kanto",
+      "place": "odawara",
+      "lon": 139.15476,
+      "lat": 35.25621,
+      "n02": {
+        "name": "小田原",
+        "operator": "東海旅客鉄道",
+        "lines": [
+          "東海道新幹線"
+        ],
+        "groupCode": "005215"
+      }
+    },
+    {
+      "id": "hakone-yumoto-sta",
+      "name": {
+        "ja": "箱根湯本駅",
+        "en": "Hakone-Yumoto Station"
+      },
+      "region": "kanto",
+      "place": "hakone",
+      "lon": 139.10395,
+      "lat": 35.23354,
+      "n02": {
+        "name": "箱根湯本",
+        "operator": "小田急箱根",
+        "lines": [
+          "鉄道線"
+        ],
+        "groupCode": "005271"
+      }
+    },
+    {
+      "id": "otsuki-sta",
+      "name": {
+        "ja": "大月駅",
+        "en": "Otsuki Station"
+      },
+      "region": "chubu",
+      "place": "otsuki",
+      "lon": 138.94215,
+      "lat": 35.61308,
+      "n02": {
+        "name": "大月",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "中央線"
+        ],
+        "groupCode": "004166"
+      }
+    },
+    {
+      "id": "kawaguchiko-sta",
+      "name": {
+        "ja": "河口湖駅",
+        "en": "Kawaguchiko Station"
+      },
+      "region": "chubu",
+      "place": "kawaguchiko",
+      "lon": 138.76938,
+      "lat": 35.49798,
+      "n02": {
+        "name": "河口湖",
+        "operator": "富士山麓電気鉄道",
+        "lines": [
+          "河口湖線"
+        ],
+        "groupCode": "004529"
+      }
+    },
+    {
+      "id": "tobu-nikko-sta",
+      "name": {
+        "ja": "東武日光駅",
+        "en": "Tobu-Nikko Station"
+      },
+      "region": "kanto",
+      "place": "nikko",
+      "lon": 139.61993,
+      "lat": 36.74809,
+      "n02": {
+        "name": "東武日光",
+        "operator": "東武鉄道",
+        "lines": [
+          "日光線"
+        ],
+        "groupCode": "001859"
+      }
+    },
+    {
+      "id": "nikko-sta",
+      "name": {
+        "ja": "JR日光駅",
+        "en": "JR Nikko Station"
+      },
+      "region": "kanto",
+      "place": "nikko",
+      "lon": 139.6222,
+      "lat": 36.74739,
+      "n02": {
+        "name": "日光",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "日光線"
+        ],
+        "groupCode": "001862"
+      }
+    },
+    {
+      "id": "narita-airport-sta",
+      "name": {
+        "ja": "成田空港駅",
+        "en": "Narita Airport Station"
+      },
+      "region": "kanto",
+      "place": "narita-airport",
+      "lon": 140.3863,
+      "lat": 35.76573,
+      "n02": {
+        "name": "成田空港",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "成田線"
+        ],
+        "groupCode": "003203"
+      }
+    },
+    {
+      "id": "haneda-airport-t12-sta",
+      "name": {
+        "ja": "羽田空港第1・第2ターミナル駅",
+        "en": "Haneda Airport Terminal 1·2 Station"
+      },
+      "region": "kanto",
+      "place": "haneda-airport",
+      "lon": 139.78602,
+      "lat": 35.5498,
+      "n02": {
+        "name": "羽田空港第1・第2ターミナル",
+        "operator": "京浜急行電鉄",
+        "lines": [
+          "空港線"
+        ],
+        "groupCode": "004368"
+      }
+    },
+    {
+      "id": "shizuoka-sta",
+      "name": {
+        "ja": "静岡駅",
+        "en": "Shizuoka Station"
+      },
+      "region": "chubu",
+      "place": "shizuoka",
+      "lon": 138.38968,
+      "lat": 34.97174,
+      "n02": {
+        "name": "静岡",
+        "operator": "東海旅客鉄道",
+        "lines": [
+          "東海道新幹線"
+        ],
+        "groupCode": "006128"
+      }
+    },
+    {
+      "id": "nagoya-sta",
+      "name": {
+        "ja": "名古屋駅",
+        "en": "Nagoya Station"
+      },
+      "region": "chubu",
+      "place": "nagoya",
+      "lon": 136.88096,
+      "lat": 35.17075,
+      "n02": {
+        "name": "名古屋",
+        "operator": "東海旅客鉄道",
+        "lines": [
+          "東海道新幹線"
+        ],
+        "groupCode": "005451"
+      }
+    },
+    {
+      "id": "takayama-sta",
+      "name": {
+        "ja": "高山駅",
+        "en": "Takayama Station"
+      },
+      "region": "chubu",
+      "place": "takayama",
+      "lon": 137.2514,
+      "lat": 36.14069,
+      "n02": {
+        "name": "高山",
+        "operator": "東海旅客鉄道",
+        "lines": [
+          "高山線"
+        ],
+        "groupCode": "002587"
+      }
+    },
+    {
+      "id": "toyama-sta",
+      "name": {
+        "ja": "富山駅",
+        "en": "Toyama Station"
+      },
+      "region": "chubu",
+      "place": "toyama",
+      "lon": 137.21331,
+      "lat": 36.70144,
+      "n02": {
+        "name": "富山",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "北陸新幹線"
+        ],
+        "groupCode": "001925"
+      }
+    },
+    {
+      "id": "kanazawa-sta",
+      "name": {
+        "ja": "金沢駅",
+        "en": "Kanazawa Station"
+      },
+      "region": "chubu",
+      "place": "kanazawa",
+      "lon": 136.64804,
+      "lat": 36.57792,
+      "n02": {
+        "name": "金沢",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "北陸新幹線"
+        ],
+        "groupCode": "002093"
+      }
+    },
+    {
+      "id": "tsuruga-sta",
+      "name": {
+        "ja": "敦賀駅",
+        "en": "Tsuruga Station"
+      },
+      "region": "chubu",
+      "place": "tsuruga",
+      "lon": 136.07792,
+      "lat": 35.64495,
+      "n02": {
+        "name": "敦賀",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "北陸新幹線"
+        ],
+        "groupCode": "010186"
+      }
+    },
+    {
+      "id": "nagano-sta",
+      "name": {
+        "ja": "長野駅",
+        "en": "Nagano Station"
+      },
+      "region": "chubu",
+      "place": "nagano",
+      "lon": 138.18887,
+      "lat": 36.64281,
+      "n02": {
+        "name": "長野",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "北陸新幹線"
+        ],
+        "groupCode": "002031"
+      }
+    },
+    {
+      "id": "matsumoto-sta",
+      "name": {
+        "ja": "松本駅",
+        "en": "Matsumoto Station"
+      },
+      "region": "chubu",
+      "place": "matsumoto",
+      "lon": 137.96463,
+      "lat": 36.23027,
+      "n02": {
+        "name": "松本",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "篠ノ井線"
+        ],
+        "groupCode": "002506"
+      }
+    },
+    {
+      "id": "hakuba-sta",
+      "name": {
+        "ja": "白馬駅",
+        "en": "Hakuba Station"
+      },
+      "region": "chubu",
+      "place": "hakuba",
+      "lon": 137.8639,
+      "lat": 36.69601,
+      "n02": {
+        "name": "白馬",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "大糸線"
+        ],
+        "groupCode": "001946"
+      }
+    },
+    {
+      "id": "niigata-sta",
+      "name": {
+        "ja": "新潟駅",
+        "en": "Niigata Station"
+      },
+      "region": "chubu",
+      "place": "niigata",
+      "lon": 139.06175,
+      "lat": 37.91201,
+      "n02": {
+        "name": "新潟",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "上越新幹線"
+        ],
+        "groupCode": "001296"
+      }
+    },
+    {
+      "id": "kyoto-sta",
+      "name": {
+        "ja": "京都駅",
+        "en": "Kyoto Station"
+      },
+      "region": "kansai",
+      "place": "kyoto",
+      "lon": 135.75834,
+      "lat": 34.98461,
+      "n02": {
+        "name": "京都",
+        "operator": "東海旅客鉄道",
+        "lines": [
+          "東海道新幹線"
+        ],
+        "groupCode": "006079"
+      }
+    },
+    {
+      "id": "shin-osaka-sta",
+      "name": {
+        "ja": "新大阪駅",
+        "en": "Shin-Osaka Station"
+      },
+      "region": "kansai",
+      "place": "osaka",
+      "lon": 135.50009,
+      "lat": 34.73354,
+      "n02": {
+        "name": "新大阪",
+        "operator": "東海旅客鉄道",
+        "lines": [
+          "東海道新幹線"
+        ],
+        "groupCode": "006911"
+      }
+    },
+    {
+      "id": "osaka-sta",
+      "name": {
+        "ja": "大阪駅",
+        "en": "Osaka Station"
+      },
+      "region": "kansai",
+      "place": "osaka",
+      "lon": 135.49429,
+      "lat": 34.70255,
+      "n02": {
+        "name": "大阪",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "東海道線"
+        ],
+        "groupCode": "007068"
+      }
+    },
+    {
+      "id": "namba-sta",
+      "name": {
+        "ja": "難波駅（南海）",
+        "en": "Namba Station (Nankai)"
+      },
+      "region": "kansai",
+      "place": "osaka",
+      "lon": 135.50225,
+      "lat": 34.66315,
+      "n02": {
+        "name": "難波",
+        "operator": "南海電気鉄道",
+        "lines": [
+          "南海本線"
+        ],
+        "groupCode": "007356"
+      }
+    },
+    {
+      "id": "gokurakubashi-sta",
+      "name": {
+        "ja": "極楽橋駅",
+        "en": "Gokurakubashi Station"
+      },
+      "region": "kansai",
+      "place": "koyasan",
+      "lon": 135.58206,
+      "lat": 34.23439,
+      "n02": {
+        "name": "極楽橋",
+        "operator": "南海電気鉄道",
+        "lines": [
+          "高野線"
+        ],
+        "groupCode": "008362"
+      }
+    },
+    {
+      "id": "koyasan-sta",
+      "name": {
+        "ja": "高野山駅",
+        "en": "Koyasan Station"
+      },
+      "region": "kansai",
+      "place": "koyasan",
+      "lon": 135.57754,
+      "lat": 34.22774,
+      "n02": {
+        "name": "高野山",
+        "operator": "南海電気鉄道",
+        "lines": [
+          "鋼索線"
+        ],
+        "groupCode": "008373"
+      }
+    },
+    {
+      "id": "kansai-airport-sta",
+      "name": {
+        "ja": "関西空港駅",
+        "en": "Kansai Airport Station"
+      },
+      "region": "kansai",
+      "place": "kansai-airport",
+      "lon": 135.2432,
+      "lat": 34.4359,
+      "n02": {
+        "name": "関西空港",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "関西空港線"
+        ],
+        "groupCode": "007958"
+      }
+    },
+    {
+      "id": "nara-sta",
+      "name": {
+        "ja": "JR奈良駅",
+        "en": "JR Nara Station"
+      },
+      "region": "kansai",
+      "place": "nara",
+      "lon": 135.81885,
+      "lat": 34.6805,
+      "n02": {
+        "name": "奈良",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "関西線"
+        ],
+        "groupCode": "007210"
+      }
+    },
+    {
+      "id": "kintetsu-nara-sta",
+      "name": {
+        "ja": "近鉄奈良駅",
+        "en": "Kintetsu-Nara Station"
+      },
+      "region": "kansai",
+      "place": "nara",
+      "lon": 135.82785,
+      "lat": 34.68397,
+      "n02": {
+        "name": "近鉄奈良",
+        "operator": "近畿日本鉄道",
+        "lines": [
+          "奈良線"
+        ],
+        "groupCode": "007183"
+      }
+    },
+    {
+      "id": "himeji-sta",
+      "name": {
+        "ja": "姫路駅",
+        "en": "Himeji Station"
+      },
+      "region": "kansai",
+      "place": "himeji",
+      "lon": 134.69122,
+      "lat": 34.82637,
+      "n02": {
+        "name": "姫路",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "山陽新幹線"
+        ],
+        "groupCode": "006509"
+      }
+    },
+    {
+      "id": "okayama-sta",
+      "name": {
+        "ja": "岡山駅",
+        "en": "Okayama Station"
+      },
+      "region": "chugoku-shikoku",
+      "place": "okayama",
+      "lon": 133.91797,
+      "lat": 34.66563,
+      "n02": {
+        "name": "岡山",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "山陽新幹線"
+        ],
+        "groupCode": "007310"
+      }
+    },
+    {
+      "id": "uno-sta",
+      "name": {
+        "ja": "宇野駅",
+        "en": "Uno Station"
+      },
+      "region": "chugoku-shikoku",
+      "place": "uno",
+      "lon": 133.95381,
+      "lat": 34.49509,
+      "n02": {
+        "name": "宇野",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "宇野線"
+        ],
+        "groupCode": "007852"
+      }
+    },
+    {
+      "id": "takamatsu-sta",
+      "name": {
+        "ja": "高松駅",
+        "en": "Takamatsu Station"
+      },
+      "region": "chugoku-shikoku",
+      "place": "takamatsu",
+      "lon": 134.04533,
+      "lat": 34.35056,
+      "n02": {
+        "name": "高松",
+        "operator": "四国旅客鉄道",
+        "lines": [
+          "予讃線"
+        ],
+        "groupCode": "008163"
+      }
+    },
+    {
+      "id": "hiroshima-sta",
+      "name": {
+        "ja": "広島駅",
+        "en": "Hiroshima Station"
+      },
+      "region": "chugoku-shikoku",
+      "place": "hiroshima",
+      "lon": 132.47517,
+      "lat": 34.39847,
+      "n02": {
+        "name": "広島",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "山陽新幹線"
+        ],
+        "groupCode": "008029"
+      }
+    },
+    {
+      "id": "miyajimaguchi-sta",
+      "name": {
+        "ja": "宮島口駅",
+        "en": "Miyajimaguchi Station"
+      },
+      "region": "chugoku-shikoku",
+      "place": "miyajima",
+      "lon": 132.30272,
+      "lat": 34.31211,
+      "n02": {
+        "name": "宮島口",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "山陽線"
+        ],
+        "groupCode": "008243"
+      }
+    },
+    {
+      "id": "shin-yamaguchi-sta",
+      "name": {
+        "ja": "新山口駅",
+        "en": "Shin-Yamaguchi Station"
+      },
+      "region": "chugoku-shikoku",
+      "place": "yamaguchi",
+      "lon": 131.39723,
+      "lat": 34.0933,
+      "n02": {
+        "name": "新山口",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "山陽新幹線"
+        ],
+        "groupCode": "008476"
+      }
+    },
+    {
+      "id": "kokura-sta",
+      "name": {
+        "ja": "小倉駅",
+        "en": "Kokura Station"
+      },
+      "region": "kyushu",
+      "place": "kitakyushu",
+      "lon": 130.88345,
+      "lat": 33.88712,
+      "n02": {
+        "name": "小倉",
+        "operator": "西日本旅客鉄道",
+        "lines": [
+          "山陽新幹線"
+        ],
+        "groupCode": "008684"
+      }
+    },
+    {
+      "id": "hakata-sta",
+      "name": {
+        "ja": "博多駅",
+        "en": "Hakata Station"
+      },
+      "region": "kyushu",
+      "place": "fukuoka",
+      "lon": 130.42118,
+      "lat": 33.58957,
+      "n02": {
+        "name": "博多",
+        "operator": "九州旅客鉄道",
+        "lines": [
+          "九州新幹線"
+        ],
+        "groupCode": "009033"
+      }
+    },
+    {
+      "id": "yufuin-sta",
+      "name": {
+        "ja": "由布院駅",
+        "en": "Yufuin Station"
+      },
+      "region": "kyushu",
+      "place": "yufuin",
+      "lon": 131.35492,
+      "lat": 33.26245,
+      "n02": {
+        "name": "由布院",
+        "operator": "九州旅客鉄道",
+        "lines": [
+          "久大線"
+        ],
+        "groupCode": "009447"
+      }
+    },
+    {
+      "id": "oita-sta",
+      "name": {
+        "ja": "大分駅",
+        "en": "Oita Station"
+      },
+      "region": "kyushu",
+      "place": "oita",
+      "lon": 131.6067,
+      "lat": 33.2326,
+      "n02": {
+        "name": "大分",
+        "operator": "九州旅客鉄道",
+        "lines": [
+          "日豊線"
+        ],
+        "groupCode": "009479"
+      }
+    },
+    {
+      "id": "beppu-sta",
+      "name": {
+        "ja": "別府駅",
+        "en": "Beppu Station"
+      },
+      "region": "kyushu",
+      "place": "beppu",
+      "lon": 131.50026,
+      "lat": 33.27947,
+      "n02": {
+        "name": "別府",
+        "operator": "九州旅客鉄道",
+        "lines": [
+          "日豊線"
+        ],
+        "groupCode": "009428"
+      }
+    },
+    {
+      "id": "kumamoto-sta",
+      "name": {
+        "ja": "熊本駅",
+        "en": "Kumamoto Station"
+      },
+      "region": "kyushu",
+      "place": "kumamoto",
+      "lon": 130.68869,
+      "lat": 32.79054,
+      "n02": {
+        "name": "熊本",
+        "operator": "九州旅客鉄道",
+        "lines": [
+          "九州新幹線"
+        ],
+        "groupCode": "009785"
+      }
+    },
+    {
+      "id": "nagasaki-sta",
+      "name": {
+        "ja": "長崎駅",
+        "en": "Nagasaki Station"
+      },
+      "region": "kyushu",
+      "place": "nagasaki",
+      "lon": 129.86908,
+      "lat": 32.75244,
+      "n02": {
+        "name": "長崎",
+        "operator": "九州旅客鉄道",
+        "lines": [
+          "西九州新幹線"
+        ],
+        "groupCode": "009822"
+      }
+    },
+    {
+      "id": "kagoshima-chuo-sta",
+      "name": {
+        "ja": "鹿児島中央駅",
+        "en": "Kagoshima-Chuo Station"
+      },
+      "region": "kyushu",
+      "place": "kagoshima",
+      "lon": 130.54103,
+      "lat": 31.58378,
+      "n02": {
+        "name": "鹿児島中央",
+        "operator": "九州旅客鉄道",
+        "lines": [
+          "九州新幹線"
+        ],
+        "groupCode": "010047"
+      }
+    },
+    {
+      "id": "naha-airport-sta",
+      "name": {
+        "ja": "那覇空港駅",
+        "en": "Naha Airport Station"
+      },
+      "region": "okinawa",
+      "place": "naha",
+      "lon": 127.65229,
+      "lat": 26.20666,
+      "n02": {
+        "name": "那覇空港",
+        "operator": "沖縄都市モノレール",
+        "lines": [
+          "沖縄都市モノレール線"
+        ],
+        "groupCode": "010138"
+      }
+    },
+    {
+      "id": "kenchomae-sta",
+      "name": {
+        "ja": "県庁前駅",
+        "en": "Kenchomae Station"
+      },
+      "region": "okinawa",
+      "place": "naha",
+      "lon": 127.67932,
+      "lat": 26.21439,
+      "n02": {
+        "name": "県庁前",
+        "operator": "沖縄都市モノレール",
+        "lines": [
+          "沖縄都市モノレール線"
+        ],
+        "groupCode": "010136"
+      }
+    },
+    {
+      "id": "sendai-sta",
+      "name": {
+        "ja": "仙台駅",
+        "en": "Sendai Station"
+      },
+      "region": "tohoku",
+      "place": "sendai",
+      "lon": 140.88216,
+      "lat": 38.26097,
+      "n02": {
+        "name": "仙台",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "東北新幹線"
+        ],
+        "groupCode": "001177"
+      }
+    },
+    {
+      "id": "shin-aomori-sta",
+      "name": {
+        "ja": "新青森駅",
+        "en": "Shin-Aomori Station"
+      },
+      "region": "tohoku",
+      "place": "aomori",
+      "lon": 140.69348,
+      "lat": 40.8278,
+      "n02": {
+        "name": "新青森",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "東北新幹線"
+        ],
+        "groupCode": "000531"
+      }
+    },
+    {
+      "id": "shin-hakodate-hokuto-sta",
+      "name": {
+        "ja": "新函館北斗駅",
+        "en": "Shin-Hakodate-Hokuto Station"
+      },
+      "region": "hokkaido",
+      "place": "hakodate",
+      "lon": 140.64865,
+      "lat": 41.90463,
+      "n02": {
+        "name": "新函館北斗",
+        "operator": "北海道旅客鉄道",
+        "lines": [
+          "北海道新幹線"
+        ],
+        "groupCode": "000429"
+      }
+    },
+    {
+      "id": "sapporo-sta",
+      "name": {
+        "ja": "札幌駅",
+        "en": "Sapporo Station"
+      },
+      "region": "hokkaido",
+      "place": "sapporo",
+      "lon": 141.34999,
+      "lat": 43.06837,
+      "n02": {
+        "name": "札幌",
+        "operator": "北海道旅客鉄道",
+        "lines": [
+          "函館線"
+        ],
+        "groupCode": "000227"
+      }
+    },
+    {
+      "id": "new-chitose-airport-sta",
+      "name": {
+        "ja": "新千歳空港駅",
+        "en": "New Chitose Airport Station"
+      },
+      "region": "hokkaido",
+      "place": "new-chitose-airport",
+      "lon": 141.68079,
+      "lat": 42.78754,
+      "n02": {
+        "name": "新千歳空港",
+        "operator": "北海道旅客鉄道",
+        "lines": [
+          "千歳線"
+        ],
+        "groupCode": "000357"
+      }
+    }
+  ]
+}

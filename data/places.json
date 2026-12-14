@@ -1,0 +1,1405 @@
+{
+  "meta": {
+    "publisher": "JapanTransportHub",
+    "url": "https://japantransporthub.com/japan-transport-map/",
+    "licence": "CC BY 4.0 (JapanTransportHub original compilation: selection, IDs, names, corridor grouping)",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
+    "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
+    "coordinateSource": {
+      "name": "MLIT National Land Numerical Information, Railway (N02), 2025 edition",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html",
+      "licence": "CC BY 4.0",
+      "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
+      "processing": "Station point = mean of the N02 platform segment vertices for the named operator/line."
+    },
+    "coastlineSource": {
+      "name": "Natural Earth 10m Admin 0 Countries (Japan)",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "licence": "Public domain",
+      "processing": "Douglas-Peucker 0.02°, islets below threshold dropped except the Nansei islands.",
+      "version": "5.1.1"
+    },
+    "geometry": "Schematic: straight segments between stations. Not track geometry, not a timetable.",
+    "dataCreated": "2026-12-12",
+    "dataChecked": "2026-12-13"
+  },
+  "places": [
+    {
+      "id": "tokyo",
+      "type": "City",
+      "name": {
+        "ja": "東京",
+        "en": "Tokyo"
+      },
+      "region": "kanto",
+      "representativeStation": "tokyo-sta",
+      "coordinates": {
+        "lon": 139.76788,
+        "lat": 35.6811,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-to-kyoto-osaka",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-to-kyoto-osaka/",
+        "fr": "https://japantransporthub.com/fr/tokyo-to-kyoto-osaka/",
+        "de": "https://japantransporthub.com/de/tokyo-to-kyoto-osaka/",
+        "es": "https://japantransporthub.com/es/tokyo-to-kyoto-osaka/",
+        "ja": "https://japantransporthub.com/ja/tokyo-to-kyoto-osaka/",
+        "ko": "https://japantransporthub.com/ko/tokyo-to-kyoto-osaka/",
+        "ru": "https://japantransporthub.com/ru/tokyo-to-kyoto-osaka/",
+        "zh": "https://japantransporthub.com/zh/tokyo-to-kyoto-osaka/"
+      }
+    },
+    {
+      "id": "yokohama",
+      "type": "City",
+      "name": {
+        "ja": "横浜",
+        "en": "Yokohama"
+      },
+      "region": "kanto",
+      "representativeStation": "shin-yokohama-sta",
+      "coordinates": {
+        "lon": 139.61719,
+        "lat": 35.50698,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "odawara",
+      "type": "City",
+      "name": {
+        "ja": "小田原",
+        "en": "Odawara"
+      },
+      "region": "kanto",
+      "representativeStation": "odawara-sta",
+      "coordinates": {
+        "lon": 139.15476,
+        "lat": 35.25621,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "hakone",
+      "type": "City",
+      "name": {
+        "ja": "箱根",
+        "en": "Hakone"
+      },
+      "region": "kanto",
+      "representativeStation": "hakone-yumoto-sta",
+      "coordinates": {
+        "lon": 139.10395,
+        "lat": 35.23354,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-to-hakone",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-to-hakone/",
+        "fr": "https://japantransporthub.com/fr/tokyo-to-hakone/",
+        "de": "https://japantransporthub.com/de/tokyo-to-hakone/",
+        "es": "https://japantransporthub.com/es/tokyo-to-hakone/",
+        "ja": "https://japantransporthub.com/ja/tokyo-to-hakone/",
+        "ko": "https://japantransporthub.com/ko/tokyo-to-hakone/",
+        "ru": "https://japantransporthub.com/ru/tokyo-to-hakone/",
+        "zh": "https://japantransporthub.com/zh/tokyo-to-hakone/"
+      }
+    },
+    {
+      "id": "otsuki",
+      "type": "City",
+      "name": {
+        "ja": "大月",
+        "en": "Otsuki"
+      },
+      "region": "chubu",
+      "representativeStation": "otsuki-sta",
+      "coordinates": {
+        "lon": 138.94215,
+        "lat": 35.61308,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "kawaguchiko",
+      "type": "City",
+      "name": {
+        "ja": "河口湖",
+        "en": "Kawaguchiko"
+      },
+      "region": "chubu",
+      "representativeStation": "kawaguchiko-sta",
+      "coordinates": {
+        "lon": 138.76938,
+        "lat": 35.49798,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-to-kawaguchiko",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-to-kawaguchiko/",
+        "fr": "https://japantransporthub.com/fr/tokyo-to-kawaguchiko/",
+        "de": "https://japantransporthub.com/de/tokyo-to-kawaguchiko/",
+        "es": "https://japantransporthub.com/es/tokyo-to-kawaguchiko/",
+        "ja": "https://japantransporthub.com/ja/tokyo-to-kawaguchiko/",
+        "ko": "https://japantransporthub.com/ko/tokyo-to-kawaguchiko/",
+        "ru": "https://japantransporthub.com/ru/tokyo-to-kawaguchiko/",
+        "zh": "https://japantransporthub.com/zh/tokyo-to-kawaguchiko/"
+      }
+    },
+    {
+      "id": "nikko",
+      "type": "City",
+      "name": {
+        "ja": "日光",
+        "en": "Nikko"
+      },
+      "region": "kanto",
+      "representativeStation": "tobu-nikko-sta",
+      "coordinates": {
+        "lon": 139.61993,
+        "lat": 36.74809,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-to-nikko",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-to-nikko/",
+        "fr": "https://japantransporthub.com/fr/tokyo-to-nikko/",
+        "de": "https://japantransporthub.com/de/tokyo-to-nikko/",
+        "es": "https://japantransporthub.com/es/tokyo-to-nikko/",
+        "ja": "https://japantransporthub.com/ja/tokyo-to-nikko/",
+        "ko": "https://japantransporthub.com/ko/tokyo-to-nikko/",
+        "ru": "https://japantransporthub.com/ru/tokyo-to-nikko/",
+        "zh": "https://japantransporthub.com/zh/tokyo-to-nikko/"
+      }
+    },
+    {
+      "id": "narita-airport",
+      "type": "Airport",
+      "name": {
+        "ja": "成田空港",
+        "en": "Narita Airport"
+      },
+      "region": "kanto",
+      "representativeStation": "narita-airport-sta",
+      "coordinates": {
+        "lon": 140.3863,
+        "lat": 35.76573,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "narita-airport",
+      "guide": {
+        "en": "https://japantransporthub.com/narita-airport/",
+        "fr": "https://japantransporthub.com/fr/narita-airport/",
+        "de": "https://japantransporthub.com/de/narita-airport/",
+        "es": "https://japantransporthub.com/es/narita-airport/",
+        "ja": "https://japantransporthub.com/ja/narita-airport/",
+        "ko": "https://japantransporthub.com/ko/narita-airport/",
+        "ru": "https://japantransporthub.com/ru/narita-airport/",
+        "zh": "https://japantransporthub.com/zh/narita-airport/"
+      }
+    },
+    {
+      "id": "haneda-airport",
+      "type": "Airport",
+      "name": {
+        "ja": "羽田空港",
+        "en": "Haneda Airport"
+      },
+      "region": "kanto",
+      "representativeStation": "haneda-airport-t12-sta",
+      "coordinates": {
+        "lon": 139.78602,
+        "lat": 35.5498,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "haneda-airport",
+      "guide": {
+        "en": "https://japantransporthub.com/haneda-airport/",
+        "fr": "https://japantransporthub.com/fr/haneda-airport/",
+        "de": "https://japantransporthub.com/de/haneda-airport/",
+        "es": "https://japantransporthub.com/es/haneda-airport/",
+        "ja": "https://japantransporthub.com/ja/haneda-airport/",
+        "ko": "https://japantransporthub.com/ko/haneda-airport/",
+        "ru": "https://japantransporthub.com/ru/haneda-airport/",
+        "zh": "https://japantransporthub.com/zh/haneda-airport/"
+      }
+    },
+    {
+      "id": "shizuoka",
+      "type": "City",
+      "name": {
+        "ja": "静岡",
+        "en": "Shizuoka"
+      },
+      "region": "chubu",
+      "representativeStation": "shizuoka-sta",
+      "coordinates": {
+        "lon": 138.38968,
+        "lat": 34.97174,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "nagoya",
+      "type": "City",
+      "name": {
+        "ja": "名古屋",
+        "en": "Nagoya"
+      },
+      "region": "chubu",
+      "representativeStation": "nagoya-sta",
+      "coordinates": {
+        "lon": 136.88096,
+        "lat": 35.17075,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "takayama",
+      "type": "City",
+      "name": {
+        "ja": "高山",
+        "en": "Takayama"
+      },
+      "region": "chubu",
+      "representativeStation": "takayama-sta",
+      "coordinates": {
+        "lon": 137.2514,
+        "lat": 36.14069,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-to-takayama",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-to-takayama/",
+        "fr": "https://japantransporthub.com/fr/tokyo-to-takayama/",
+        "de": "https://japantransporthub.com/de/tokyo-to-takayama/",
+        "es": "https://japantransporthub.com/es/tokyo-to-takayama/",
+        "ja": "https://japantransporthub.com/ja/tokyo-to-takayama/",
+        "ko": "https://japantransporthub.com/ko/tokyo-to-takayama/",
+        "ru": "https://japantransporthub.com/ru/tokyo-to-takayama/",
+        "zh": "https://japantransporthub.com/zh/tokyo-to-takayama/"
+      }
+    },
+    {
+      "id": "toyama",
+      "type": "City",
+      "name": {
+        "ja": "富山",
+        "en": "Toyama"
+      },
+      "region": "chubu",
+      "representativeStation": "toyama-sta",
+      "coordinates": {
+        "lon": 137.21331,
+        "lat": 36.70144,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "kanazawa",
+      "type": "City",
+      "name": {
+        "ja": "金沢",
+        "en": "Kanazawa"
+      },
+      "region": "chubu",
+      "representativeStation": "kanazawa-sta",
+      "coordinates": {
+        "lon": 136.64804,
+        "lat": 36.57792,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-osaka-to-kanazawa",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-osaka-to-kanazawa/",
+        "fr": "https://japantransporthub.com/fr/tokyo-osaka-to-kanazawa/",
+        "de": "https://japantransporthub.com/de/tokyo-osaka-to-kanazawa/",
+        "es": "https://japantransporthub.com/es/tokyo-osaka-to-kanazawa/",
+        "ja": "https://japantransporthub.com/ja/tokyo-osaka-to-kanazawa/",
+        "ko": "https://japantransporthub.com/ko/tokyo-osaka-to-kanazawa/",
+        "ru": "https://japantransporthub.com/ru/tokyo-osaka-to-kanazawa/",
+        "zh": "https://japantransporthub.com/zh/tokyo-osaka-to-kanazawa/"
+      }
+    },
+    {
+      "id": "tsuruga",
+      "type": "City",
+      "name": {
+        "ja": "敦賀",
+        "en": "Tsuruga"
+      },
+      "region": "chubu",
+      "representativeStation": "tsuruga-sta",
+      "coordinates": {
+        "lon": 136.07792,
+        "lat": 35.64495,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "nagano",
+      "type": "City",
+      "name": {
+        "ja": "長野",
+        "en": "Nagano"
+      },
+      "region": "chubu",
+      "representativeStation": "nagano-sta",
+      "coordinates": {
+        "lon": 138.18887,
+        "lat": 36.64281,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-to-nagano-hakuba",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-to-nagano-hakuba/",
+        "fr": "https://japantransporthub.com/fr/tokyo-to-nagano-hakuba/",
+        "de": "https://japantransporthub.com/de/tokyo-to-nagano-hakuba/",
+        "es": "https://japantransporthub.com/es/tokyo-to-nagano-hakuba/",
+        "ja": "https://japantransporthub.com/ja/tokyo-to-nagano-hakuba/",
+        "ko": "https://japantransporthub.com/ko/tokyo-to-nagano-hakuba/",
+        "ru": "https://japantransporthub.com/ru/tokyo-to-nagano-hakuba/",
+        "zh": "https://japantransporthub.com/zh/tokyo-to-nagano-hakuba/"
+      }
+    },
+    {
+      "id": "matsumoto",
+      "type": "City",
+      "name": {
+        "ja": "松本",
+        "en": "Matsumoto"
+      },
+      "region": "chubu",
+      "representativeStation": "matsumoto-sta",
+      "coordinates": {
+        "lon": 137.96463,
+        "lat": 36.23027,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "hakuba",
+      "type": "City",
+      "name": {
+        "ja": "白馬",
+        "en": "Hakuba"
+      },
+      "region": "chubu",
+      "representativeStation": "hakuba-sta",
+      "coordinates": {
+        "lon": 137.8639,
+        "lat": 36.69601,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-to-nagano-hakuba",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-to-nagano-hakuba/",
+        "fr": "https://japantransporthub.com/fr/tokyo-to-nagano-hakuba/",
+        "de": "https://japantransporthub.com/de/tokyo-to-nagano-hakuba/",
+        "es": "https://japantransporthub.com/es/tokyo-to-nagano-hakuba/",
+        "ja": "https://japantransporthub.com/ja/tokyo-to-nagano-hakuba/",
+        "ko": "https://japantransporthub.com/ko/tokyo-to-nagano-hakuba/",
+        "ru": "https://japantransporthub.com/ru/tokyo-to-nagano-hakuba/",
+        "zh": "https://japantransporthub.com/zh/tokyo-to-nagano-hakuba/"
+      }
+    },
+    {
+      "id": "niigata",
+      "type": "City",
+      "name": {
+        "ja": "新潟",
+        "en": "Niigata"
+      },
+      "region": "chubu",
+      "representativeStation": "niigata-sta",
+      "coordinates": {
+        "lon": 139.06175,
+        "lat": 37.91201,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "kyoto",
+      "type": "City",
+      "name": {
+        "ja": "京都",
+        "en": "Kyoto"
+      },
+      "region": "kansai",
+      "representativeStation": "kyoto-sta",
+      "coordinates": {
+        "lon": 135.75834,
+        "lat": 34.98461,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-to-kyoto-osaka",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-to-kyoto-osaka/",
+        "fr": "https://japantransporthub.com/fr/tokyo-to-kyoto-osaka/",
+        "de": "https://japantransporthub.com/de/tokyo-to-kyoto-osaka/",
+        "es": "https://japantransporthub.com/es/tokyo-to-kyoto-osaka/",
+        "ja": "https://japantransporthub.com/ja/tokyo-to-kyoto-osaka/",
+        "ko": "https://japantransporthub.com/ko/tokyo-to-kyoto-osaka/",
+        "ru": "https://japantransporthub.com/ru/tokyo-to-kyoto-osaka/",
+        "zh": "https://japantransporthub.com/zh/tokyo-to-kyoto-osaka/"
+      }
+    },
+    {
+      "id": "osaka",
+      "type": "City",
+      "name": {
+        "ja": "大阪",
+        "en": "Osaka"
+      },
+      "region": "kansai",
+      "representativeStation": "shin-osaka-sta",
+      "coordinates": {
+        "lon": 135.50009,
+        "lat": 34.73354,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "tokyo-to-kyoto-osaka",
+      "guide": {
+        "en": "https://japantransporthub.com/tokyo-to-kyoto-osaka/",
+        "fr": "https://japantransporthub.com/fr/tokyo-to-kyoto-osaka/",
+        "de": "https://japantransporthub.com/de/tokyo-to-kyoto-osaka/",
+        "es": "https://japantransporthub.com/es/tokyo-to-kyoto-osaka/",
+        "ja": "https://japantransporthub.com/ja/tokyo-to-kyoto-osaka/",
+        "ko": "https://japantransporthub.com/ko/tokyo-to-kyoto-osaka/",
+        "ru": "https://japantransporthub.com/ru/tokyo-to-kyoto-osaka/",
+        "zh": "https://japantransporthub.com/zh/tokyo-to-kyoto-osaka/"
+      }
+    },
+    {
+      "id": "koyasan",
+      "type": "City",
+      "name": {
+        "ja": "高野山",
+        "en": "Koyasan"
+      },
+      "region": "kansai",
+      "representativeStation": "koyasan-sta",
+      "coordinates": {
+        "lon": 135.57754,
+        "lat": 34.22774,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "osaka-to-koyasan",
+      "guide": {
+        "en": "https://japantransporthub.com/osaka-to-koyasan/",
+        "fr": "https://japantransporthub.com/fr/osaka-to-koyasan/",
+        "de": "https://japantransporthub.com/de/osaka-to-koyasan/",
+        "es": "https://japantransporthub.com/es/osaka-to-koyasan/",
+        "ja": "https://japantransporthub.com/ja/osaka-to-koyasan/",
+        "ko": "https://japantransporthub.com/ko/osaka-to-koyasan/",
+        "ru": "https://japantransporthub.com/ru/osaka-to-koyasan/",
+        "zh": "https://japantransporthub.com/zh/osaka-to-koyasan/"
+      }
+    },
+    {
+      "id": "kansai-airport",
+      "type": "Airport",
+      "name": {
+        "ja": "関西空港",
+        "en": "Kansai Airport"
+      },
+      "region": "kansai",
+      "representativeStation": "kansai-airport-sta",
+      "coordinates": {
+        "lon": 135.2432,
+        "lat": 34.4359,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "kansai-airport",
+      "guide": {
+        "en": "https://japantransporthub.com/kansai-airport/",
+        "fr": "https://japantransporthub.com/fr/kansai-airport/",
+        "de": "https://japantransporthub.com/de/kansai-airport/",
+        "es": "https://japantransporthub.com/es/kansai-airport/",
+        "ja": "https://japantransporthub.com/ja/kansai-airport/",
+        "ko": "https://japantransporthub.com/ko/kansai-airport/",
+        "ru": "https://japantransporthub.com/ru/kansai-airport/",
+        "zh": "https://japantransporthub.com/zh/kansai-airport/"
+      }
+    },
+    {
+      "id": "nara",
+      "type": "City",
+      "name": {
+        "ja": "奈良",
+        "en": "Nara"
+      },
+      "region": "kansai",
+      "representativeStation": "kintetsu-nara-sta",
+      "coordinates": {
+        "lon": 135.82785,
+        "lat": 34.68397,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "himeji",
+      "type": "City",
+      "name": {
+        "ja": "姫路",
+        "en": "Himeji"
+      },
+      "region": "kansai",
+      "representativeStation": "himeji-sta",
+      "coordinates": {
+        "lon": 134.69122,
+        "lat": 34.82637,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "okayama",
+      "type": "City",
+      "name": {
+        "ja": "岡山",
+        "en": "Okayama"
+      },
+      "region": "chugoku-shikoku",
+      "representativeStation": "okayama-sta",
+      "coordinates": {
+        "lon": 133.91797,
+        "lat": 34.66563,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "uno",
+      "type": "City",
+      "name": {
+        "ja": "宇野",
+        "en": "Uno"
+      },
+      "region": "chugoku-shikoku",
+      "representativeStation": "uno-sta",
+      "coordinates": {
+        "lon": 133.95381,
+        "lat": 34.49509,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "naoshima-teshima-ferries",
+      "guide": {
+        "en": "https://japantransporthub.com/naoshima-teshima-ferries/",
+        "fr": "https://japantransporthub.com/fr/naoshima-teshima-ferries/",
+        "de": "https://japantransporthub.com/de/naoshima-teshima-ferries/",
+        "es": "https://japantransporthub.com/es/naoshima-teshima-ferries/",
+        "ja": "https://japantransporthub.com/ja/naoshima-teshima-ferries/",
+        "ko": "https://japantransporthub.com/ko/naoshima-teshima-ferries/",
+        "ru": "https://japantransporthub.com/ru/naoshima-teshima-ferries/",
+        "zh": "https://japantransporthub.com/zh/naoshima-teshima-ferries/"
+      }
+    },
+    {
+      "id": "takamatsu",
+      "type": "City",
+      "name": {
+        "ja": "高松",
+        "en": "Takamatsu"
+      },
+      "region": "chugoku-shikoku",
+      "representativeStation": "takamatsu-sta",
+      "coordinates": {
+        "lon": 134.04533,
+        "lat": 34.35056,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "naoshima-teshima-ferries",
+      "guide": {
+        "en": "https://japantransporthub.com/naoshima-teshima-ferries/",
+        "fr": "https://japantransporthub.com/fr/naoshima-teshima-ferries/",
+        "de": "https://japantransporthub.com/de/naoshima-teshima-ferries/",
+        "es": "https://japantransporthub.com/es/naoshima-teshima-ferries/",
+        "ja": "https://japantransporthub.com/ja/naoshima-teshima-ferries/",
+        "ko": "https://japantransporthub.com/ko/naoshima-teshima-ferries/",
+        "ru": "https://japantransporthub.com/ru/naoshima-teshima-ferries/",
+        "zh": "https://japantransporthub.com/zh/naoshima-teshima-ferries/"
+      }
+    },
+    {
+      "id": "hiroshima",
+      "type": "City",
+      "name": {
+        "ja": "広島",
+        "en": "Hiroshima"
+      },
+      "region": "chugoku-shikoku",
+      "representativeStation": "hiroshima-sta",
+      "coordinates": {
+        "lon": 132.47517,
+        "lat": 34.39847,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "osaka-kyoto-to-hiroshima-miyajima",
+      "guide": {
+        "en": "https://japantransporthub.com/osaka-kyoto-to-hiroshima-miyajima/",
+        "fr": "https://japantransporthub.com/fr/osaka-kyoto-to-hiroshima-miyajima/",
+        "de": "https://japantransporthub.com/de/osaka-kyoto-to-hiroshima-miyajima/",
+        "es": "https://japantransporthub.com/es/osaka-kyoto-to-hiroshima-miyajima/",
+        "ja": "https://japantransporthub.com/ja/osaka-kyoto-to-hiroshima-miyajima/",
+        "ko": "https://japantransporthub.com/ko/osaka-kyoto-to-hiroshima-miyajima/",
+        "ru": "https://japantransporthub.com/ru/osaka-kyoto-to-hiroshima-miyajima/",
+        "zh": "https://japantransporthub.com/zh/osaka-kyoto-to-hiroshima-miyajima/"
+      }
+    },
+    {
+      "id": "miyajima",
+      "type": "City",
+      "name": {
+        "ja": "宮島",
+        "en": "Miyajima"
+      },
+      "region": "chugoku-shikoku",
+      "representativeStation": "miyajimaguchi-sta",
+      "coordinates": {
+        "lon": 132.30272,
+        "lat": 34.31211,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "osaka-kyoto-to-hiroshima-miyajima",
+      "guide": {
+        "en": "https://japantransporthub.com/osaka-kyoto-to-hiroshima-miyajima/",
+        "fr": "https://japantransporthub.com/fr/osaka-kyoto-to-hiroshima-miyajima/",
+        "de": "https://japantransporthub.com/de/osaka-kyoto-to-hiroshima-miyajima/",
+        "es": "https://japantransporthub.com/es/osaka-kyoto-to-hiroshima-miyajima/",
+        "ja": "https://japantransporthub.com/ja/osaka-kyoto-to-hiroshima-miyajima/",
+        "ko": "https://japantransporthub.com/ko/osaka-kyoto-to-hiroshima-miyajima/",
+        "ru": "https://japantransporthub.com/ru/osaka-kyoto-to-hiroshima-miyajima/",
+        "zh": "https://japantransporthub.com/zh/osaka-kyoto-to-hiroshima-miyajima/"
+      }
+    },
+    {
+      "id": "yamaguchi",
+      "type": "City",
+      "name": {
+        "ja": "山口",
+        "en": "Yamaguchi"
+      },
+      "region": "chugoku-shikoku",
+      "representativeStation": "shin-yamaguchi-sta",
+      "coordinates": {
+        "lon": 131.39723,
+        "lat": 34.0933,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "kitakyushu",
+      "type": "City",
+      "name": {
+        "ja": "北九州",
+        "en": "Kitakyushu"
+      },
+      "region": "kyushu",
+      "representativeStation": "kokura-sta",
+      "coordinates": {
+        "lon": 130.88345,
+        "lat": 33.88712,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "fukuoka",
+      "type": "City",
+      "name": {
+        "ja": "福岡",
+        "en": "Fukuoka"
+      },
+      "region": "kyushu",
+      "representativeStation": "hakata-sta",
+      "coordinates": {
+        "lon": 130.42118,
+        "lat": 33.58957,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "fukuoka-to-yufuin-beppu",
+      "guide": {
+        "en": "https://japantransporthub.com/fukuoka-to-yufuin-beppu/",
+        "fr": "https://japantransporthub.com/fr/fukuoka-to-yufuin-beppu/",
+        "de": "https://japantransporthub.com/de/fukuoka-to-yufuin-beppu/",
+        "es": "https://japantransporthub.com/es/fukuoka-to-yufuin-beppu/",
+        "ja": "https://japantransporthub.com/ja/fukuoka-to-yufuin-beppu/",
+        "ko": "https://japantransporthub.com/ko/fukuoka-to-yufuin-beppu/",
+        "ru": "https://japantransporthub.com/ru/fukuoka-to-yufuin-beppu/",
+        "zh": "https://japantransporthub.com/zh/fukuoka-to-yufuin-beppu/"
+      }
+    },
+    {
+      "id": "yufuin",
+      "type": "City",
+      "name": {
+        "ja": "由布院",
+        "en": "Yufuin"
+      },
+      "region": "kyushu",
+      "representativeStation": "yufuin-sta",
+      "coordinates": {
+        "lon": 131.35492,
+        "lat": 33.26245,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "fukuoka-to-yufuin-beppu",
+      "guide": {
+        "en": "https://japantransporthub.com/fukuoka-to-yufuin-beppu/",
+        "fr": "https://japantransporthub.com/fr/fukuoka-to-yufuin-beppu/",
+        "de": "https://japantransporthub.com/de/fukuoka-to-yufuin-beppu/",
+        "es": "https://japantransporthub.com/es/fukuoka-to-yufuin-beppu/",
+        "ja": "https://japantransporthub.com/ja/fukuoka-to-yufuin-beppu/",
+        "ko": "https://japantransporthub.com/ko/fukuoka-to-yufuin-beppu/",
+        "ru": "https://japantransporthub.com/ru/fukuoka-to-yufuin-beppu/",
+        "zh": "https://japantransporthub.com/zh/fukuoka-to-yufuin-beppu/"
+      }
+    },
+    {
+      "id": "oita",
+      "type": "City",
+      "name": {
+        "ja": "大分",
+        "en": "Oita"
+      },
+      "region": "kyushu",
+      "representativeStation": "oita-sta",
+      "coordinates": {
+        "lon": 131.6067,
+        "lat": 33.2326,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "beppu",
+      "type": "City",
+      "name": {
+        "ja": "別府",
+        "en": "Beppu"
+      },
+      "region": "kyushu",
+      "representativeStation": "beppu-sta",
+      "coordinates": {
+        "lon": 131.50026,
+        "lat": 33.27947,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "fukuoka-to-yufuin-beppu",
+      "guide": {
+        "en": "https://japantransporthub.com/fukuoka-to-yufuin-beppu/",
+        "fr": "https://japantransporthub.com/fr/fukuoka-to-yufuin-beppu/",
+        "de": "https://japantransporthub.com/de/fukuoka-to-yufuin-beppu/",
+        "es": "https://japantransporthub.com/es/fukuoka-to-yufuin-beppu/",
+        "ja": "https://japantransporthub.com/ja/fukuoka-to-yufuin-beppu/",
+        "ko": "https://japantransporthub.com/ko/fukuoka-to-yufuin-beppu/",
+        "ru": "https://japantransporthub.com/ru/fukuoka-to-yufuin-beppu/",
+        "zh": "https://japantransporthub.com/zh/fukuoka-to-yufuin-beppu/"
+      }
+    },
+    {
+      "id": "kumamoto",
+      "type": "City",
+      "name": {
+        "ja": "熊本",
+        "en": "Kumamoto"
+      },
+      "region": "kyushu",
+      "representativeStation": "kumamoto-sta",
+      "coordinates": {
+        "lon": 130.68869,
+        "lat": 32.79054,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "nagasaki",
+      "type": "City",
+      "name": {
+        "ja": "長崎",
+        "en": "Nagasaki"
+      },
+      "region": "kyushu",
+      "representativeStation": "nagasaki-sta",
+      "coordinates": {
+        "lon": 129.86908,
+        "lat": 32.75244,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "kagoshima",
+      "type": "City",
+      "name": {
+        "ja": "鹿児島",
+        "en": "Kagoshima"
+      },
+      "region": "kyushu",
+      "representativeStation": "kagoshima-chuo-sta",
+      "coordinates": {
+        "lon": 130.54103,
+        "lat": 31.58378,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "kagoshima-to-yakushima",
+      "guide": {
+        "en": "https://japantransporthub.com/kagoshima-to-yakushima/",
+        "fr": "https://japantransporthub.com/fr/kagoshima-to-yakushima/",
+        "de": "https://japantransporthub.com/de/kagoshima-to-yakushima/",
+        "es": "https://japantransporthub.com/es/kagoshima-to-yakushima/",
+        "ja": "https://japantransporthub.com/ja/kagoshima-to-yakushima/",
+        "ko": "https://japantransporthub.com/ko/kagoshima-to-yakushima/",
+        "ru": "https://japantransporthub.com/ru/kagoshima-to-yakushima/",
+        "zh": "https://japantransporthub.com/zh/kagoshima-to-yakushima/"
+      }
+    },
+    {
+      "id": "naha",
+      "type": "City",
+      "name": {
+        "ja": "那覇",
+        "en": "Naha"
+      },
+      "region": "okinawa",
+      "representativeStation": "kenchomae-sta",
+      "coordinates": {
+        "lon": 127.67932,
+        "lat": 26.21439,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": "okinawa-island-ferries",
+      "guide": {
+        "en": "https://japantransporthub.com/okinawa-island-ferries/",
+        "fr": "https://japantransporthub.com/fr/okinawa-island-ferries/",
+        "de": "https://japantransporthub.com/de/okinawa-island-ferries/",
+        "es": "https://japantransporthub.com/es/okinawa-island-ferries/",
+        "ja": "https://japantransporthub.com/ja/okinawa-island-ferries/",
+        "ko": "https://japantransporthub.com/ko/okinawa-island-ferries/",
+        "ru": "https://japantransporthub.com/ru/okinawa-island-ferries/",
+        "zh": "https://japantransporthub.com/zh/okinawa-island-ferries/"
+      }
+    },
+    {
+      "id": "sendai",
+      "type": "City",
+      "name": {
+        "ja": "仙台",
+        "en": "Sendai"
+      },
+      "region": "tohoku",
+      "representativeStation": "sendai-sta",
+      "coordinates": {
+        "lon": 140.88216,
+        "lat": 38.26097,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "aomori",
+      "type": "City",
+      "name": {
+        "ja": "青森",
+        "en": "Aomori"
+      },
+      "region": "tohoku",
+      "representativeStation": "shin-aomori-sta",
+      "coordinates": {
+        "lon": 140.69348,
+        "lat": 40.8278,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "hakodate",
+      "type": "City",
+      "name": {
+        "ja": "函館",
+        "en": "Hakodate"
+      },
+      "region": "hokkaido",
+      "representativeStation": "shin-hakodate-hokuto-sta",
+      "coordinates": {
+        "lon": 140.64865,
+        "lat": 41.90463,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "sapporo",
+      "type": "City",
+      "name": {
+        "ja": "札幌",
+        "en": "Sapporo"
+      },
+      "region": "hokkaido",
+      "representativeStation": "sapporo-sta",
+      "coordinates": {
+        "lon": 141.34999,
+        "lat": 43.06837,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "new-chitose-airport",
+      "type": "Airport",
+      "name": {
+        "ja": "新千歳空港",
+        "en": "New Chitose Airport"
+      },
+      "region": "hokkaido",
+      "representativeStation": "new-chitose-airport-sta",
+      "coordinates": {
+        "lon": 141.68079,
+        "lat": 42.78754,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "yakushima",
+      "type": "Island",
+      "name": {
+        "ja": "屋久島",
+        "en": "Yakushima"
+      },
+      "region": null,
+      "representativeStation": null,
+      "coordinates": null,
+      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "guideId": "kagoshima-to-yakushima",
+      "guide": {
+        "en": "https://japantransporthub.com/kagoshima-to-yakushima/",
+        "fr": "https://japantransporthub.com/fr/kagoshima-to-yakushima/",
+        "de": "https://japantransporthub.com/de/kagoshima-to-yakushima/",
+        "es": "https://japantransporthub.com/es/kagoshima-to-yakushima/",
+        "ja": "https://japantransporthub.com/ja/kagoshima-to-yakushima/",
+        "ko": "https://japantransporthub.com/ko/kagoshima-to-yakushima/",
+        "ru": "https://japantransporthub.com/ru/kagoshima-to-yakushima/",
+        "zh": "https://japantransporthub.com/zh/kagoshima-to-yakushima/"
+      }
+    },
+    {
+      "id": "naoshima",
+      "type": "Island",
+      "name": {
+        "ja": "直島",
+        "en": "Naoshima"
+      },
+      "region": null,
+      "representativeStation": null,
+      "coordinates": null,
+      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "guideId": "naoshima-teshima-ferries",
+      "guide": {
+        "en": "https://japantransporthub.com/naoshima-teshima-ferries/",
+        "fr": "https://japantransporthub.com/fr/naoshima-teshima-ferries/",
+        "de": "https://japantransporthub.com/de/naoshima-teshima-ferries/",
+        "es": "https://japantransporthub.com/es/naoshima-teshima-ferries/",
+        "ja": "https://japantransporthub.com/ja/naoshima-teshima-ferries/",
+        "ko": "https://japantransporthub.com/ko/naoshima-teshima-ferries/",
+        "ru": "https://japantransporthub.com/ru/naoshima-teshima-ferries/",
+        "zh": "https://japantransporthub.com/zh/naoshima-teshima-ferries/"
+      }
+    },
+    {
+      "id": "teshima",
+      "type": "Island",
+      "name": {
+        "ja": "豊島",
+        "en": "Teshima"
+      },
+      "region": null,
+      "representativeStation": null,
+      "coordinates": null,
+      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "guideId": "naoshima-teshima-ferries",
+      "guide": {
+        "en": "https://japantransporthub.com/naoshima-teshima-ferries/",
+        "fr": "https://japantransporthub.com/fr/naoshima-teshima-ferries/",
+        "de": "https://japantransporthub.com/de/naoshima-teshima-ferries/",
+        "es": "https://japantransporthub.com/es/naoshima-teshima-ferries/",
+        "ja": "https://japantransporthub.com/ja/naoshima-teshima-ferries/",
+        "ko": "https://japantransporthub.com/ko/naoshima-teshima-ferries/",
+        "ru": "https://japantransporthub.com/ru/naoshima-teshima-ferries/",
+        "zh": "https://japantransporthub.com/zh/naoshima-teshima-ferries/"
+      }
+    },
+    {
+      "id": "shirakawa-go",
+      "type": "Village",
+      "name": {
+        "ja": "白川郷",
+        "en": "Shirakawa-go"
+      },
+      "region": null,
+      "representativeStation": null,
+      "coordinates": null,
+      "coordinateTask": "Source the Shirakawa-go bus terminal point from an official/open dataset with commercial-use terms (not C02); until then list only.",
+      "guideId": "kanazawa-shirakawa-go-takayama",
+      "guide": {
+        "en": "https://japantransporthub.com/kanazawa-shirakawa-go-takayama/",
+        "fr": "https://japantransporthub.com/fr/kanazawa-shirakawa-go-takayama/",
+        "de": "https://japantransporthub.com/de/kanazawa-shirakawa-go-takayama/",
+        "es": "https://japantransporthub.com/es/kanazawa-shirakawa-go-takayama/",
+        "ja": "https://japantransporthub.com/ja/kanazawa-shirakawa-go-takayama/",
+        "ko": "https://japantransporthub.com/ko/kanazawa-shirakawa-go-takayama/",
+        "ru": "https://japantransporthub.com/ru/kanazawa-shirakawa-go-takayama/",
+        "zh": "https://japantransporthub.com/zh/kanazawa-shirakawa-go-takayama/"
+      }
+    },
+    {
+      "id": "zamami",
+      "type": "Island",
+      "name": {
+        "ja": "座間味島",
+        "en": "Zamami Island"
+      },
+      "region": null,
+      "representativeStation": null,
+      "coordinates": null,
+      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "guideId": "okinawa-island-ferries",
+      "guide": {
+        "en": "https://japantransporthub.com/okinawa-island-ferries/",
+        "fr": "https://japantransporthub.com/fr/okinawa-island-ferries/",
+        "de": "https://japantransporthub.com/de/okinawa-island-ferries/",
+        "es": "https://japantransporthub.com/es/okinawa-island-ferries/",
+        "ja": "https://japantransporthub.com/ja/okinawa-island-ferries/",
+        "ko": "https://japantransporthub.com/ko/okinawa-island-ferries/",
+        "ru": "https://japantransporthub.com/ru/okinawa-island-ferries/",
+        "zh": "https://japantransporthub.com/zh/okinawa-island-ferries/"
+      }
+    },
+    {
+      "id": "tokashiki",
+      "type": "Island",
+      "name": {
+        "ja": "渡嘉敷島",
+        "en": "Tokashiki Island"
+      },
+      "region": null,
+      "representativeStation": null,
+      "coordinates": null,
+      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "guideId": "okinawa-island-ferries",
+      "guide": {
+        "en": "https://japantransporthub.com/okinawa-island-ferries/",
+        "fr": "https://japantransporthub.com/fr/okinawa-island-ferries/",
+        "de": "https://japantransporthub.com/de/okinawa-island-ferries/",
+        "es": "https://japantransporthub.com/es/okinawa-island-ferries/",
+        "ja": "https://japantransporthub.com/ja/okinawa-island-ferries/",
+        "ko": "https://japantransporthub.com/ko/okinawa-island-ferries/",
+        "ru": "https://japantransporthub.com/ru/okinawa-island-ferries/",
+        "zh": "https://japantransporthub.com/zh/okinawa-island-ferries/"
+      }
+    },
+    {
+      "id": "ishigaki",
+      "type": "Island",
+      "name": {
+        "ja": "石垣島",
+        "en": "Ishigaki Island"
+      },
+      "region": null,
+      "representativeStation": null,
+      "coordinates": null,
+      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    }
+  ]
+}

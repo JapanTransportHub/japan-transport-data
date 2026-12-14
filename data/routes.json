@@ -1,0 +1,671 @@
+{
+  "meta": {
+    "publisher": "JapanTransportHub",
+    "url": "https://japantransporthub.com/japan-transport-map/",
+    "licence": "CC BY 4.0 (JapanTransportHub original compilation: selection, IDs, names, corridor grouping)",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
+    "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
+    "coordinateSource": {
+      "name": "MLIT National Land Numerical Information, Railway (N02), 2025 edition",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html",
+      "licence": "CC BY 4.0",
+      "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
+      "processing": "Station point = mean of the N02 platform segment vertices for the named operator/line."
+    },
+    "coastlineSource": {
+      "name": "Natural Earth 10m Admin 0 Countries (Japan)",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "licence": "Public domain",
+      "processing": "Douglas-Peucker 0.02°, islets below threshold dropped except the Nansei islands.",
+      "version": "5.1.1"
+    },
+    "geometry": "Schematic: straight segments between stations. Not track geometry, not a timetable.",
+    "dataCreated": "2026-12-12",
+    "dataChecked": "2026-12-13"
+  },
+  "routes": [
+    {
+      "id": "tokaido-shinkansen",
+      "kind": "national",
+      "name": {
+        "ja": "東海道新幹線",
+        "en": "Tokaido Shinkansen"
+      },
+      "modes": [
+        "shinkansen"
+      ],
+      "stops": [
+        "tokyo-sta",
+        "shin-yokohama-sta",
+        "odawara-sta",
+        "shizuoka-sta",
+        "nagoya-sta",
+        "kyoto-sta",
+        "shin-osaka-sta"
+      ],
+      "guideId": "tokyo-to-kyoto-osaka",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "sanyo-shinkansen",
+      "kind": "national",
+      "name": {
+        "ja": "山陽新幹線",
+        "en": "Sanyo Shinkansen"
+      },
+      "modes": [
+        "shinkansen"
+      ],
+      "stops": [
+        "shin-osaka-sta",
+        "himeji-sta",
+        "okayama-sta",
+        "hiroshima-sta",
+        "shin-yamaguchi-sta",
+        "kokura-sta",
+        "hakata-sta"
+      ],
+      "guideId": "osaka-kyoto-to-hiroshima-miyajima",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "kyushu-shinkansen",
+      "kind": "national",
+      "name": {
+        "ja": "九州新幹線",
+        "en": "Kyushu Shinkansen"
+      },
+      "modes": [
+        "shinkansen"
+      ],
+      "stops": [
+        "hakata-sta",
+        "kumamoto-sta",
+        "kagoshima-chuo-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "nishi-kyushu-shinkansen",
+      "kind": "national",
+      "name": {
+        "ja": "西九州新幹線",
+        "en": "Nishi-Kyushu Shinkansen"
+      },
+      "modes": [
+        "rail-and-shinkansen"
+      ],
+      "stops": [
+        "hakata-sta",
+        "nagasaki-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "tohoku-shinkansen",
+      "kind": "national",
+      "name": {
+        "ja": "東北新幹線",
+        "en": "Tohoku Shinkansen"
+      },
+      "modes": [
+        "shinkansen"
+      ],
+      "stops": [
+        "tokyo-sta",
+        "sendai-sta",
+        "shin-aomori-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "hokkaido-shinkansen",
+      "kind": "national",
+      "name": {
+        "ja": "北海道新幹線",
+        "en": "Hokkaido Shinkansen"
+      },
+      "modes": [
+        "shinkansen"
+      ],
+      "stops": [
+        "shin-aomori-sta",
+        "shin-hakodate-hokuto-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "hakodate-sapporo",
+      "kind": "national",
+      "name": {
+        "ja": "函館・札幌（特急）",
+        "en": "Hakodate–Sapporo limited express"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "shin-hakodate-hokuto-sta",
+        "sapporo-sta"
+      ],
+      "guideId": "sapporo-to-hakodate",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "hokuriku-shinkansen",
+      "kind": "national",
+      "name": {
+        "ja": "北陸新幹線",
+        "en": "Hokuriku Shinkansen"
+      },
+      "modes": [
+        "shinkansen"
+      ],
+      "stops": [
+        "tokyo-sta",
+        "nagano-sta",
+        "toyama-sta",
+        "kanazawa-sta",
+        "tsuruga-sta"
+      ],
+      "guideId": "tokyo-osaka-to-kanazawa",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "joetsu-shinkansen",
+      "kind": "national",
+      "name": {
+        "ja": "上越新幹線",
+        "en": "Joetsu Shinkansen"
+      },
+      "modes": [
+        "shinkansen"
+      ],
+      "stops": [
+        "tokyo-sta",
+        "niigata-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "tsuruga-kyoto",
+      "kind": "national",
+      "name": {
+        "ja": "敦賀・京都大阪（特急）",
+        "en": "Tsuruga–Kyoto/Osaka limited express"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "tsuruga-sta",
+        "kyoto-sta",
+        "osaka-sta"
+      ],
+      "guideId": "tokyo-osaka-to-kanazawa",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "chuo-fuji",
+      "kind": "regional",
+      "name": {
+        "ja": "中央線・富士急行線",
+        "en": "Chuo Line and Fujikyu Line"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "shinjuku-sta",
+        "otsuki-sta",
+        "kawaguchiko-sta"
+      ],
+      "guideId": "tokyo-to-kawaguchiko",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "odakyu-hakone",
+      "kind": "regional",
+      "name": {
+        "ja": "小田急線・箱根登山鉄道",
+        "en": "Odakyu Line to Hakone"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "shinjuku-sta",
+        "odawara-sta",
+        "hakone-yumoto-sta"
+      ],
+      "guideId": "tokyo-to-hakone",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "tobu-nikko",
+      "kind": "regional",
+      "name": {
+        "ja": "東武日光線",
+        "en": "Tobu Nikko Line"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "asakusa-sta",
+        "tobu-nikko-sta"
+      ],
+      "guideId": "tokyo-to-nikko",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "hida-line",
+      "kind": "regional",
+      "name": {
+        "ja": "高山本線（ひだ）",
+        "en": "Takayama Line (Hida)"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "nagoya-sta",
+        "takayama-sta",
+        "toyama-sta"
+      ],
+      "guideId": "kyoto-osaka-to-takayama",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "chuo-oito",
+      "kind": "regional",
+      "name": {
+        "ja": "中央本線・大糸線",
+        "en": "Chuo and Oito lines"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "nagoya-sta",
+        "matsumoto-sta",
+        "hakuba-sta"
+      ],
+      "guideId": "tokyo-to-nagano-hakuba",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "nagano-hakuba-bus",
+      "kind": "regional",
+      "name": {
+        "ja": "長野・白馬（バス）",
+        "en": "Nagano–Hakuba bus"
+      },
+      "modes": [
+        "bus"
+      ],
+      "stops": [
+        "nagano-sta",
+        "hakuba-sta"
+      ],
+      "guideId": "tokyo-to-nagano-hakuba",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "kanazawa-takayama-bus",
+      "kind": "regional",
+      "name": {
+        "ja": "金沢・白川郷・高山（バス）",
+        "en": "Kanazawa–Shirakawa-go–Takayama bus"
+      },
+      "modes": [
+        "bus"
+      ],
+      "stops": [
+        "kanazawa-sta",
+        "takayama-sta"
+      ],
+      "guideId": "kanazawa-shirakawa-go-takayama",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "nankai-koya",
+      "kind": "regional",
+      "name": {
+        "ja": "南海高野線・鋼索線",
+        "en": "Nankai Koya Line and cable car"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "namba-sta",
+        "gokurakubashi-sta",
+        "koyasan-sta"
+      ],
+      "guideId": "osaka-to-koyasan",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "kyudai-yufu",
+      "kind": "regional",
+      "name": {
+        "ja": "久大本線（ゆふ）",
+        "en": "Kyudai Line (Yufu)"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "hakata-sta",
+        "yufuin-sta",
+        "oita-sta"
+      ],
+      "guideId": "fukuoka-to-yufuin-beppu",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "nippo-sonic",
+      "kind": "regional",
+      "name": {
+        "ja": "日豊本線（ソニック）",
+        "en": "Nippo Line (Sonic)"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "kokura-sta",
+        "beppu-sta",
+        "oita-sta"
+      ],
+      "guideId": "fukuoka-to-yufuin-beppu",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "uno-line",
+      "kind": "regional",
+      "name": {
+        "ja": "宇野線",
+        "en": "Uno Line"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "okayama-sta",
+        "uno-sta"
+      ],
+      "guideId": "naoshima-teshima-ferries",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "sanyo-miyajimaguchi",
+      "kind": "regional",
+      "name": {
+        "ja": "山陽本線（宮島口）",
+        "en": "Sanyo Line to Miyajimaguchi"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "hiroshima-sta",
+        "miyajimaguchi-sta"
+      ],
+      "guideId": "osaka-kyoto-to-hiroshima-miyajima",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "narita-access",
+      "kind": "airport",
+      "name": {
+        "ja": "成田空港アクセス",
+        "en": "Narita Airport rail access"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "narita-airport-sta",
+        "tokyo-sta"
+      ],
+      "guideId": "narita-airport",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "haneda-access",
+      "kind": "airport",
+      "name": {
+        "ja": "羽田空港アクセス",
+        "en": "Haneda Airport rail access"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "haneda-airport-t12-sta",
+        "tokyo-sta"
+      ],
+      "guideId": "haneda-airport",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "kix-access",
+      "kind": "airport",
+      "name": {
+        "ja": "関西空港アクセス",
+        "en": "Kansai Airport rail access"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "kansai-airport-sta",
+        "shin-osaka-sta",
+        "kyoto-sta"
+      ],
+      "guideId": "kansai-airport",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "new-chitose-access",
+      "kind": "airport",
+      "name": {
+        "ja": "新千歳空港アクセス",
+        "en": "New Chitose Airport rail access"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "new-chitose-airport-sta",
+        "sapporo-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "kyoto-nara",
+      "kind": "regional",
+      "name": {
+        "ja": "京都・奈良",
+        "en": "Kyoto–Nara rail"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "kyoto-sta",
+        "kintetsu-nara-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "tokyo-kyoto-osaka-bus",
+      "kind": "regional",
+      "name": {
+        "ja": "東京・京都大阪（高速バス）",
+        "en": "Tokyo–Kyoto/Osaka highway bus"
+      },
+      "modes": [
+        "bus"
+      ],
+      "stops": [
+        "shinjuku-sta",
+        "kyoto-sta",
+        "osaka-sta"
+      ],
+      "guideId": "tokyo-to-kyoto-osaka",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "shinjuku-kawaguchiko-bus",
+      "kind": "regional",
+      "name": {
+        "ja": "新宿・河口湖（高速バス）",
+        "en": "Shinjuku–Kawaguchiko highway bus"
+      },
+      "modes": [
+        "bus"
+      ],
+      "stops": [
+        "shinjuku-sta",
+        "kawaguchiko-sta"
+      ],
+      "guideId": "tokyo-to-kawaguchiko",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "osaka-beppu-ferry",
+      "kind": "ferry",
+      "name": {
+        "ja": "大阪・別府航路（夜行）",
+        "en": "Osaka–Beppu overnight ferry"
+      },
+      "modes": [
+        "ferry"
+      ],
+      "from": "osaka",
+      "to": "beppu",
+      "alsoFrom": [],
+      "alsoTo": [],
+      "guideId": "osaka-to-beppu-ferry",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic-sea"
+    },
+    {
+      "id": "kagoshima-yakushima",
+      "kind": "ferry",
+      "name": {
+        "ja": "鹿児島・屋久島",
+        "en": "Kagoshima–Yakushima"
+      },
+      "modes": [
+        "ferry",
+        "flight"
+      ],
+      "from": "kagoshima",
+      "to": "yakushima",
+      "alsoFrom": [],
+      "alsoTo": [],
+      "guideId": "kagoshima-to-yakushima",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic-sea"
+    },
+    {
+      "id": "uno-takamatsu-naoshima",
+      "kind": "ferry",
+      "name": {
+        "ja": "宇野・高松・直島",
+        "en": "Uno/Takamatsu–Naoshima"
+      },
+      "modes": [
+        "ferry"
+      ],
+      "from": "uno",
+      "to": "naoshima",
+      "alsoFrom": [
+        "takamatsu"
+      ],
+      "alsoTo": [],
+      "guideId": "naoshima-teshima-ferries",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic-sea"
+    },
+    {
+      "id": "miyajima-ferry",
+      "kind": "ferry",
+      "name": {
+        "ja": "宮島口・宮島",
+        "en": "Miyajimaguchi–Miyajima"
+      },
+      "modes": [
+        "ferry"
+      ],
+      "from": "miyajima",
+      "to": "miyajima",
+      "alsoFrom": [],
+      "alsoTo": [],
+      "guideId": "osaka-kyoto-to-hiroshima-miyajima",
+      "status": "unverified-service-pattern",
+      "geometry": "label-only"
+    },
+    {
+      "id": "naha-kerama",
+      "kind": "ferry",
+      "name": {
+        "ja": "那覇・慶良間諸島",
+        "en": "Naha–Kerama Islands"
+      },
+      "modes": [
+        "ferry"
+      ],
+      "from": "naha",
+      "to": "zamami",
+      "alsoFrom": [],
+      "alsoTo": [
+        "tokashiki"
+      ],
+      "guideId": "okinawa-island-ferries",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic-sea"
+    }
+  ]
+}

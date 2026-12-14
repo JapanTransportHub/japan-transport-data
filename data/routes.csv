@@ -1,0 +1,35 @@
+id,kind,name_ja,name_en,modes,stops_or_places,guide_id,status
+tokaido-shinkansen,national,東海道新幹線,Tokaido Shinkansen,shinkansen,tokyo-sta > shin-yokohama-sta > odawara-sta > shizuoka-sta > nagoya-sta > kyoto-sta > shin-osaka-sta,tokyo-to-kyoto-osaka,unverified-service-pattern
+sanyo-shinkansen,national,山陽新幹線,Sanyo Shinkansen,shinkansen,shin-osaka-sta > himeji-sta > okayama-sta > hiroshima-sta > shin-yamaguchi-sta > kokura-sta > hakata-sta,osaka-kyoto-to-hiroshima-miyajima,unverified-service-pattern
+kyushu-shinkansen,national,九州新幹線,Kyushu Shinkansen,shinkansen,hakata-sta > kumamoto-sta > kagoshima-chuo-sta,,unverified-service-pattern
+nishi-kyushu-shinkansen,national,西九州新幹線,Nishi-Kyushu Shinkansen,rail-and-shinkansen,hakata-sta > nagasaki-sta,,unverified-service-pattern
+tohoku-shinkansen,national,東北新幹線,Tohoku Shinkansen,shinkansen,tokyo-sta > sendai-sta > shin-aomori-sta,,unverified-service-pattern
+hokkaido-shinkansen,national,北海道新幹線,Hokkaido Shinkansen,shinkansen,shin-aomori-sta > shin-hakodate-hokuto-sta,,unverified-service-pattern
+hakodate-sapporo,national,函館・札幌（特急）,Hakodate–Sapporo limited express,rail,shin-hakodate-hokuto-sta > sapporo-sta,sapporo-to-hakodate,unverified-service-pattern
+hokuriku-shinkansen,national,北陸新幹線,Hokuriku Shinkansen,shinkansen,tokyo-sta > nagano-sta > toyama-sta > kanazawa-sta > tsuruga-sta,tokyo-osaka-to-kanazawa,unverified-service-pattern
+joetsu-shinkansen,national,上越新幹線,Joetsu Shinkansen,shinkansen,tokyo-sta > niigata-sta,,unverified-service-pattern
+tsuruga-kyoto,national,敦賀・京都大阪（特急）,Tsuruga–Kyoto/Osaka limited express,rail,tsuruga-sta > kyoto-sta > osaka-sta,tokyo-osaka-to-kanazawa,unverified-service-pattern
+chuo-fuji,regional,中央線・富士急行線,Chuo Line and Fujikyu Line,rail,shinjuku-sta > otsuki-sta > kawaguchiko-sta,tokyo-to-kawaguchiko,unverified-service-pattern
+odakyu-hakone,regional,小田急線・箱根登山鉄道,Odakyu Line to Hakone,rail,shinjuku-sta > odawara-sta > hakone-yumoto-sta,tokyo-to-hakone,unverified-service-pattern
+tobu-nikko,regional,東武日光線,Tobu Nikko Line,rail,asakusa-sta > tobu-nikko-sta,tokyo-to-nikko,unverified-service-pattern
+hida-line,regional,高山本線（ひだ）,Takayama Line (Hida),rail,nagoya-sta > takayama-sta > toyama-sta,kyoto-osaka-to-takayama,unverified-service-pattern
+chuo-oito,regional,中央本線・大糸線,Chuo and Oito lines,rail,nagoya-sta > matsumoto-sta > hakuba-sta,tokyo-to-nagano-hakuba,unverified-service-pattern
+nagano-hakuba-bus,regional,長野・白馬（バス）,Nagano–Hakuba bus,bus,nagano-sta > hakuba-sta,tokyo-to-nagano-hakuba,unverified-service-pattern
+kanazawa-takayama-bus,regional,金沢・白川郷・高山（バス）,Kanazawa–Shirakawa-go–Takayama bus,bus,kanazawa-sta > takayama-sta,kanazawa-shirakawa-go-takayama,unverified-service-pattern
+nankai-koya,regional,南海高野線・鋼索線,Nankai Koya Line and cable car,rail,namba-sta > gokurakubashi-sta > koyasan-sta,osaka-to-koyasan,unverified-service-pattern
+kyudai-yufu,regional,久大本線（ゆふ）,Kyudai Line (Yufu),rail,hakata-sta > yufuin-sta > oita-sta,fukuoka-to-yufuin-beppu,unverified-service-pattern
+nippo-sonic,regional,日豊本線（ソニック）,Nippo Line (Sonic),rail,kokura-sta > beppu-sta > oita-sta,fukuoka-to-yufuin-beppu,unverified-service-pattern
+uno-line,regional,宇野線,Uno Line,rail,okayama-sta > uno-sta,naoshima-teshima-ferries,unverified-service-pattern
+sanyo-miyajimaguchi,regional,山陽本線（宮島口）,Sanyo Line to Miyajimaguchi,rail,hiroshima-sta > miyajimaguchi-sta,osaka-kyoto-to-hiroshima-miyajima,unverified-service-pattern
+narita-access,airport,成田空港アクセス,Narita Airport rail access,rail,narita-airport-sta > tokyo-sta,narita-airport,unverified-service-pattern
+haneda-access,airport,羽田空港アクセス,Haneda Airport rail access,rail,haneda-airport-t12-sta > tokyo-sta,haneda-airport,unverified-service-pattern
+kix-access,airport,関西空港アクセス,Kansai Airport rail access,rail,kansai-airport-sta > shin-osaka-sta > kyoto-sta,kansai-airport,unverified-service-pattern
+new-chitose-access,airport,新千歳空港アクセス,New Chitose Airport rail access,rail,new-chitose-airport-sta > sapporo-sta,,unverified-service-pattern
+kyoto-nara,regional,京都・奈良,Kyoto–Nara rail,rail,kyoto-sta > kintetsu-nara-sta,,unverified-service-pattern
+tokyo-kyoto-osaka-bus,regional,東京・京都大阪（高速バス）,Tokyo–Kyoto/Osaka highway bus,bus,shinjuku-sta > kyoto-sta > osaka-sta,tokyo-to-kyoto-osaka,unverified-service-pattern
+shinjuku-kawaguchiko-bus,regional,新宿・河口湖（高速バス）,Shinjuku–Kawaguchiko highway bus,bus,shinjuku-sta > kawaguchiko-sta,tokyo-to-kawaguchiko,unverified-service-pattern
+osaka-beppu-ferry,ferry,大阪・別府航路（夜行）,Osaka–Beppu overnight ferry,ferry,osaka > beppu,osaka-to-beppu-ferry,unverified-service-pattern
+kagoshima-yakushima,ferry,鹿児島・屋久島,Kagoshima–Yakushima,ferry flight,kagoshima > yakushima,kagoshima-to-yakushima,unverified-service-pattern
+uno-takamatsu-naoshima,ferry,宇野・高松・直島,Uno/Takamatsu–Naoshima,ferry,uno > takamatsu > naoshima,naoshima-teshima-ferries,unverified-service-pattern
+miyajima-ferry,ferry,宮島口・宮島,Miyajimaguchi–Miyajima,ferry,miyajima > miyajima,osaka-kyoto-to-hiroshima-miyajima,unverified-service-pattern
+naha-kerama,ferry,那覇・慶良間諸島,Naha–Kerama Islands,ferry,naha > zamami > tokashiki,okinawa-island-ferries,unverified-service-pattern

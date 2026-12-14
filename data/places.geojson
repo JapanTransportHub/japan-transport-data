@@ -1,0 +1,1838 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "publisher": "JapanTransportHub",
+    "url": "https://japantransporthub.com/japan-transport-map/",
+    "licence": "CC BY 4.0 (JapanTransportHub original compilation: selection, IDs, names, corridor grouping)",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
+    "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
+    "coordinateSource": {
+      "name": "MLIT National Land Numerical Information, Railway (N02), 2025 edition",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html",
+      "licence": "CC BY 4.0",
+      "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
+      "processing": "Station point = mean of the N02 platform segment vertices for the named operator/line."
+    },
+    "coastlineSource": {
+      "name": "Natural Earth 10m Admin 0 Countries (Japan)",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+      "licence": "Public domain",
+      "processing": "Douglas-Peucker 0.02°, islets below threshold dropped except the Nansei islands.",
+      "version": "5.1.1"
+    },
+    "geometry": "Schematic: straight segments between stations. Not track geometry, not a timetable.",
+    "dataCreated": "2026-12-12",
+    "dataChecked": "2026-12-13"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tokyo-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.76788,
+          35.6811
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "東京駅",
+        "name_en": "Tokyo Station",
+        "place": "tokyo",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shinjuku-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.70061,
+          35.69011
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "新宿駅",
+        "name_en": "Shinjuku Station",
+        "place": "tokyo",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "asakusa-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.79832,
+          35.71198
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "浅草駅（東武）",
+        "name_en": "Asakusa Station (Tobu)",
+        "place": "tokyo",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shin-yokohama-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61719,
+          35.50698
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "新横浜駅",
+        "name_en": "Shin-Yokohama Station",
+        "place": "yokohama",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "odawara-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.15476,
+          35.25621
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "小田原駅",
+        "name_en": "Odawara Station",
+        "place": "odawara",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hakone-yumoto-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.10395,
+          35.23354
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "箱根湯本駅",
+        "name_en": "Hakone-Yumoto Station",
+        "place": "hakone",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "otsuki-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.94215,
+          35.61308
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "大月駅",
+        "name_en": "Otsuki Station",
+        "place": "otsuki",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kawaguchiko-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.76938,
+          35.49798
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "河口湖駅",
+        "name_en": "Kawaguchiko Station",
+        "place": "kawaguchiko",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tobu-nikko-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.61993,
+          36.74809
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "東武日光駅",
+        "name_en": "Tobu-Nikko Station",
+        "place": "nikko",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nikko-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6222,
+          36.74739
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "JR日光駅",
+        "name_en": "JR Nikko Station",
+        "place": "nikko",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "narita-airport-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.3863,
+          35.76573
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "成田空港駅",
+        "name_en": "Narita Airport Station",
+        "place": "narita-airport",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haneda-airport-t12-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.78602,
+          35.5498
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "羽田空港第1・第2ターミナル駅",
+        "name_en": "Haneda Airport Terminal 1·2 Station",
+        "place": "haneda-airport",
+        "region": "kanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shizuoka-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.38968,
+          34.97174
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "静岡駅",
+        "name_en": "Shizuoka Station",
+        "place": "shizuoka",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nagoya-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.88096,
+          35.17075
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "名古屋駅",
+        "name_en": "Nagoya Station",
+        "place": "nagoya",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "takayama-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.2514,
+          36.14069
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "高山駅",
+        "name_en": "Takayama Station",
+        "place": "takayama",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "toyama-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.21331,
+          36.70144
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "富山駅",
+        "name_en": "Toyama Station",
+        "place": "toyama",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kanazawa-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.64804,
+          36.57792
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "金沢駅",
+        "name_en": "Kanazawa Station",
+        "place": "kanazawa",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tsuruga-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.07792,
+          35.64495
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "敦賀駅",
+        "name_en": "Tsuruga Station",
+        "place": "tsuruga",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nagano-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.18887,
+          36.64281
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "長野駅",
+        "name_en": "Nagano Station",
+        "place": "nagano",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "matsumoto-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.96463,
+          36.23027
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "松本駅",
+        "name_en": "Matsumoto Station",
+        "place": "matsumoto",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hakuba-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.8639,
+          36.69601
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "白馬駅",
+        "name_en": "Hakuba Station",
+        "place": "hakuba",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "niigata-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.06175,
+          37.91201
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "新潟駅",
+        "name_en": "Niigata Station",
+        "place": "niigata",
+        "region": "chubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kyoto-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.75834,
+          34.98461
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "京都駅",
+        "name_en": "Kyoto Station",
+        "place": "kyoto",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shin-osaka-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50009,
+          34.73354
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "新大阪駅",
+        "name_en": "Shin-Osaka Station",
+        "place": "osaka",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osaka-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.49429,
+          34.70255
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "大阪駅",
+        "name_en": "Osaka Station",
+        "place": "osaka",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "namba-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.50225,
+          34.66315
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "難波駅（南海）",
+        "name_en": "Namba Station (Nankai)",
+        "place": "osaka",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gokurakubashi-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.58206,
+          34.23439
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "極楽橋駅",
+        "name_en": "Gokurakubashi Station",
+        "place": "koyasan",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "koyasan-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.57754,
+          34.22774
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "高野山駅",
+        "name_en": "Koyasan Station",
+        "place": "koyasan",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kansai-airport-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.2432,
+          34.4359
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "関西空港駅",
+        "name_en": "Kansai Airport Station",
+        "place": "kansai-airport",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nara-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.81885,
+          34.6805
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "JR奈良駅",
+        "name_en": "JR Nara Station",
+        "place": "nara",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kintetsu-nara-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.82785,
+          34.68397
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "近鉄奈良駅",
+        "name_en": "Kintetsu-Nara Station",
+        "place": "nara",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "himeji-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.69122,
+          34.82637
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "姫路駅",
+        "name_en": "Himeji Station",
+        "place": "himeji",
+        "region": "kansai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "okayama-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.91797,
+          34.66563
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "岡山駅",
+        "name_en": "Okayama Station",
+        "place": "okayama",
+        "region": "chugoku-shikoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uno-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.95381,
+          34.49509
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "宇野駅",
+        "name_en": "Uno Station",
+        "place": "uno",
+        "region": "chugoku-shikoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "takamatsu-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.04533,
+          34.35056
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "高松駅",
+        "name_en": "Takamatsu Station",
+        "place": "takamatsu",
+        "region": "chugoku-shikoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hiroshima-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.47517,
+          34.39847
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "広島駅",
+        "name_en": "Hiroshima Station",
+        "place": "hiroshima",
+        "region": "chugoku-shikoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "miyajimaguchi-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.30272,
+          34.31211
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "宮島口駅",
+        "name_en": "Miyajimaguchi Station",
+        "place": "miyajima",
+        "region": "chugoku-shikoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shin-yamaguchi-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.39723,
+          34.0933
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "新山口駅",
+        "name_en": "Shin-Yamaguchi Station",
+        "place": "yamaguchi",
+        "region": "chugoku-shikoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kokura-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.88345,
+          33.88712
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "小倉駅",
+        "name_en": "Kokura Station",
+        "place": "kitakyushu",
+        "region": "kyushu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hakata-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.42118,
+          33.58957
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "博多駅",
+        "name_en": "Hakata Station",
+        "place": "fukuoka",
+        "region": "kyushu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yufuin-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.35492,
+          33.26245
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "由布院駅",
+        "name_en": "Yufuin Station",
+        "place": "yufuin",
+        "region": "kyushu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oita-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.6067,
+          33.2326
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "大分駅",
+        "name_en": "Oita Station",
+        "place": "oita",
+        "region": "kyushu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beppu-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.50026,
+          33.27947
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "別府駅",
+        "name_en": "Beppu Station",
+        "place": "beppu",
+        "region": "kyushu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kumamoto-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.68869,
+          32.79054
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "熊本駅",
+        "name_en": "Kumamoto Station",
+        "place": "kumamoto",
+        "region": "kyushu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nagasaki-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.86908,
+          32.75244
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "長崎駅",
+        "name_en": "Nagasaki Station",
+        "place": "nagasaki",
+        "region": "kyushu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kagoshima-chuo-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.54103,
+          31.58378
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "鹿児島中央駅",
+        "name_en": "Kagoshima-Chuo Station",
+        "place": "kagoshima",
+        "region": "kyushu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "naha-airport-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.65229,
+          26.20666
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "那覇空港駅",
+        "name_en": "Naha Airport Station",
+        "place": "naha",
+        "region": "okinawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kenchomae-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.67932,
+          26.21439
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "県庁前駅",
+        "name_en": "Kenchomae Station",
+        "place": "naha",
+        "region": "okinawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sendai-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.88216,
+          38.26097
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "仙台駅",
+        "name_en": "Sendai Station",
+        "place": "sendai",
+        "region": "tohoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shin-aomori-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.69348,
+          40.8278
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "新青森駅",
+        "name_en": "Shin-Aomori Station",
+        "place": "aomori",
+        "region": "tohoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shin-hakodate-hokuto-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.64865,
+          41.90463
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "新函館北斗駅",
+        "name_en": "Shin-Hakodate-Hokuto Station",
+        "place": "hakodate",
+        "region": "hokkaido"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sapporo-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.34999,
+          43.06837
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "札幌駅",
+        "name_en": "Sapporo Station",
+        "place": "sapporo",
+        "region": "hokkaido"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "new-chitose-airport-sta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.68079,
+          42.78754
+        ]
+      },
+      "properties": {
+        "kind": "station",
+        "name_ja": "新千歳空港駅",
+        "name_en": "New Chitose Airport Station",
+        "place": "new-chitose-airport",
+        "region": "hokkaido"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tokaido-shinkansen",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.76788,
+            35.6811
+          ],
+          [
+            139.61719,
+            35.50698
+          ],
+          [
+            139.15476,
+            35.25621
+          ],
+          [
+            138.38968,
+            34.97174
+          ],
+          [
+            136.88096,
+            35.17075
+          ],
+          [
+            135.75834,
+            34.98461
+          ],
+          [
+            135.50009,
+            34.73354
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "東海道新幹線",
+        "name_en": "Tokaido Shinkansen",
+        "modes": "shinkansen",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sanyo-shinkansen",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.50009,
+            34.73354
+          ],
+          [
+            134.69122,
+            34.82637
+          ],
+          [
+            133.91797,
+            34.66563
+          ],
+          [
+            132.47517,
+            34.39847
+          ],
+          [
+            131.39723,
+            34.0933
+          ],
+          [
+            130.88345,
+            33.88712
+          ],
+          [
+            130.42118,
+            33.58957
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "山陽新幹線",
+        "name_en": "Sanyo Shinkansen",
+        "modes": "shinkansen",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kyushu-shinkansen",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            130.42118,
+            33.58957
+          ],
+          [
+            130.68869,
+            32.79054
+          ],
+          [
+            130.54103,
+            31.58378
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "九州新幹線",
+        "name_en": "Kyushu Shinkansen",
+        "modes": "shinkansen",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nishi-kyushu-shinkansen",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            130.42118,
+            33.58957
+          ],
+          [
+            129.86908,
+            32.75244
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "西九州新幹線",
+        "name_en": "Nishi-Kyushu Shinkansen",
+        "modes": "rail-and-shinkansen",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tohoku-shinkansen",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.76788,
+            35.6811
+          ],
+          [
+            140.88216,
+            38.26097
+          ],
+          [
+            140.69348,
+            40.8278
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "東北新幹線",
+        "name_en": "Tohoku Shinkansen",
+        "modes": "shinkansen",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hokkaido-shinkansen",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.69348,
+            40.8278
+          ],
+          [
+            140.64865,
+            41.90463
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "北海道新幹線",
+        "name_en": "Hokkaido Shinkansen",
+        "modes": "shinkansen",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hakodate-sapporo",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.64865,
+            41.90463
+          ],
+          [
+            141.34999,
+            43.06837
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "函館・札幌（特急）",
+        "name_en": "Hakodate–Sapporo limited express",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hokuriku-shinkansen",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.76788,
+            35.6811
+          ],
+          [
+            138.18887,
+            36.64281
+          ],
+          [
+            137.21331,
+            36.70144
+          ],
+          [
+            136.64804,
+            36.57792
+          ],
+          [
+            136.07792,
+            35.64495
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "北陸新幹線",
+        "name_en": "Hokuriku Shinkansen",
+        "modes": "shinkansen",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "joetsu-shinkansen",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.76788,
+            35.6811
+          ],
+          [
+            139.06175,
+            37.91201
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "上越新幹線",
+        "name_en": "Joetsu Shinkansen",
+        "modes": "shinkansen",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tsuruga-kyoto",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.07792,
+            35.64495
+          ],
+          [
+            135.75834,
+            34.98461
+          ],
+          [
+            135.49429,
+            34.70255
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "national",
+        "name_ja": "敦賀・京都大阪（特急）",
+        "name_en": "Tsuruga–Kyoto/Osaka limited express",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chuo-fuji",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.70061,
+            35.69011
+          ],
+          [
+            138.94215,
+            35.61308
+          ],
+          [
+            138.76938,
+            35.49798
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "中央線・富士急行線",
+        "name_en": "Chuo Line and Fujikyu Line",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "odakyu-hakone",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.70061,
+            35.69011
+          ],
+          [
+            139.15476,
+            35.25621
+          ],
+          [
+            139.10395,
+            35.23354
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "小田急線・箱根登山鉄道",
+        "name_en": "Odakyu Line to Hakone",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tobu-nikko",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.79832,
+            35.71198
+          ],
+          [
+            139.61993,
+            36.74809
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "東武日光線",
+        "name_en": "Tobu Nikko Line",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hida-line",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.88096,
+            35.17075
+          ],
+          [
+            137.2514,
+            36.14069
+          ],
+          [
+            137.21331,
+            36.70144
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "高山本線（ひだ）",
+        "name_en": "Takayama Line (Hida)",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chuo-oito",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.88096,
+            35.17075
+          ],
+          [
+            137.96463,
+            36.23027
+          ],
+          [
+            137.8639,
+            36.69601
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "中央本線・大糸線",
+        "name_en": "Chuo and Oito lines",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nagano-hakuba-bus",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            138.18887,
+            36.64281
+          ],
+          [
+            137.8639,
+            36.69601
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "長野・白馬（バス）",
+        "name_en": "Nagano–Hakuba bus",
+        "modes": "bus",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kanazawa-takayama-bus",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            136.64804,
+            36.57792
+          ],
+          [
+            137.2514,
+            36.14069
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "金沢・白川郷・高山（バス）",
+        "name_en": "Kanazawa–Shirakawa-go–Takayama bus",
+        "modes": "bus",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nankai-koya",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.50225,
+            34.66315
+          ],
+          [
+            135.58206,
+            34.23439
+          ],
+          [
+            135.57754,
+            34.22774
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "南海高野線・鋼索線",
+        "name_en": "Nankai Koya Line and cable car",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kyudai-yufu",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            130.42118,
+            33.58957
+          ],
+          [
+            131.35492,
+            33.26245
+          ],
+          [
+            131.6067,
+            33.2326
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "久大本線（ゆふ）",
+        "name_en": "Kyudai Line (Yufu)",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nippo-sonic",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            130.88345,
+            33.88712
+          ],
+          [
+            131.50026,
+            33.27947
+          ],
+          [
+            131.6067,
+            33.2326
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "日豊本線（ソニック）",
+        "name_en": "Nippo Line (Sonic)",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uno-line",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            133.91797,
+            34.66563
+          ],
+          [
+            133.95381,
+            34.49509
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "宇野線",
+        "name_en": "Uno Line",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sanyo-miyajimaguchi",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            132.47517,
+            34.39847
+          ],
+          [
+            132.30272,
+            34.31211
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "山陽本線（宮島口）",
+        "name_en": "Sanyo Line to Miyajimaguchi",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "narita-access",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            140.3863,
+            35.76573
+          ],
+          [
+            139.76788,
+            35.6811
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "airport",
+        "name_ja": "成田空港アクセス",
+        "name_en": "Narita Airport rail access",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haneda-access",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.78602,
+            35.5498
+          ],
+          [
+            139.76788,
+            35.6811
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "airport",
+        "name_ja": "羽田空港アクセス",
+        "name_en": "Haneda Airport rail access",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kix-access",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.2432,
+            34.4359
+          ],
+          [
+            135.50009,
+            34.73354
+          ],
+          [
+            135.75834,
+            34.98461
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "airport",
+        "name_ja": "関西空港アクセス",
+        "name_en": "Kansai Airport rail access",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "new-chitose-access",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            141.68079,
+            42.78754
+          ],
+          [
+            141.34999,
+            43.06837
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "airport",
+        "name_ja": "新千歳空港アクセス",
+        "name_en": "New Chitose Airport rail access",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kyoto-nara",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            135.75834,
+            34.98461
+          ],
+          [
+            135.82785,
+            34.68397
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "京都・奈良",
+        "name_en": "Kyoto–Nara rail",
+        "modes": "rail",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tokyo-kyoto-osaka-bus",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.70061,
+            35.69011
+          ],
+          [
+            135.75834,
+            34.98461
+          ],
+          [
+            135.49429,
+            34.70255
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "東京・京都大阪（高速バス）",
+        "name_en": "Tokyo–Kyoto/Osaka highway bus",
+        "modes": "bus",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shinjuku-kawaguchiko-bus",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            139.70061,
+            35.69011
+          ],
+          [
+            138.76938,
+            35.49798
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "corridor",
+        "corridorKind": "regional",
+        "name_ja": "新宿・河口湖（高速バス）",
+        "name_en": "Shinjuku–Kawaguchiko highway bus",
+        "modes": "bus",
+        "schematic": true,
+        "status": "unverified-service-pattern"
+      }
+    }
+  ]
+}

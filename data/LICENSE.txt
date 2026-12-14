@@ -1,0 +1,11 @@
+JapanTransportHub Japan transport map data
+
+Compilation (selection, identifiers, names, corridor grouping): CC BY 4.0 (JapanTransportHub original compilation: selection, IDs, names, corridor grouping).
+Licence: https://creativecommons.org/licenses/by/4.0/
+Credit: JapanTransportHub, https://japantransporthub.com/japan-transport-map/
+
+Third-party material keeps its own terms:
+- Station coordinates: Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub. Licence: CC BY 4.0. https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html
+- Coastline (SVG only): Natural Earth, public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/
+
+Lines are schematic connections between stations, not track geometry, timetables or service guarantees.
