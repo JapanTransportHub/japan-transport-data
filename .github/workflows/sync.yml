@@ -1,0 +1,95 @@
+name: Sync Japan transport data and maps
+
+on:
+  schedule:
+    - cron: '17 14 * * 6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: japan-transport-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Pull and validate the live website files
+        run: |
+          python3 - <<'PY'
+          import csv
+          import io
+          import json
+          import subprocess
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          domain = 'https://japantransporthub.com'
+          data_files = ['places.json', 'stations.json', 'routes.json', 'places.geojson',
+                        'stations.csv', 'routes.csv', 'LICENSE.txt']
+          languages = ['en', 'fr', 'de', 'es', 'ja', 'ko', 'ru', 'zh']
+          sources = {Path('data') / name: f'{domain}/data/japan-transport/{name}' for name in data_files}
+          sources.update({Path('maps') / f'japan-transport-{lang}.svg':
+                          f'{domain}/assets/map/japan-transport-{lang}.svg' for lang in languages})
+          files = {}
+          for path, url in sources.items():
+              content = subprocess.check_output(['curl', '--fail', '--silent', '--show-error',
+                                                 '--retry', '2', '--max-time', '45', url])
+              if path.suffix == '.svg':
+                  assert ET.fromstring(content).tag == '{http://www.w3.org/2000/svg}svg', path
+              elif path.suffix == '.geojson':
+                  collection = json.loads(content)
+                  assert collection['type'] == 'FeatureCollection' and collection['features'], path
+              elif path.suffix == '.json':
+                  assert json.loads(content), path
+              elif path.suffix == '.csv':
+                  rows = csv.reader(io.StringIO(content.decode('utf-8-sig')))
+                  assert next(rows, None) and next(rows, None), path
+              else:
+                  assert b'CC BY 4.0' in content and b'MLIT' in content, path
+              files[path] = content
+          for path, content in files.items():
+              path.parent.mkdir(exist_ok=True)
+              path.write_bytes(content)
+          print(f'Validated {len(files)} files from Japan Transport Hub')
+          PY
+      - name: Publish changes to GitHub
+        run: |
+          git add -- data maps
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync Japan transport data and maps from website'
+          git push
+      - name: Mirror changes to Hugging Face when configured
+        env:
+          HF_TOKEN: ${{ secrets.HF_DATASET_WRITE_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$HF_TOKEN" ]; then
+            echo 'No Hugging Face write token configured. Its dataset card links to the live files.'
+            exit 0
+          fi
+          work=$(mktemp -d)
+          trap 'rm -rf -- "$work"' EXIT
+          cat > "$work/askpass" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' 'JapanTransportHub' ;;
+            *) printf '%s\n' "$HF_TOKEN" ;;
+          esac
+          ASKPASS
+          chmod 700 "$work/askpass"
+          export GIT_ASKPASS="$work/askpass" GIT_TERMINAL_PROMPT=0
+          git -c credential.helper= clone --depth 1 https://huggingface.co/datasets/JapanTransportHub/japan-transport-data "$work/dataset"
+          mkdir -p "$work/dataset/data" "$work/dataset/maps"
+          cp data/* "$work/dataset/data/"
+          cp maps/* "$work/dataset/maps/"
+          git -C "$work/dataset" add -- data maps
+          if git -C "$work/dataset" diff --cached --quiet; then exit 0; fi
+          git -C "$work/dataset" -c user.name='Japan Transport Hub' -c user.email='contact@japantransporthub.com' commit -m 'Sync Japan transport data and maps from website'
+          git -C "$work/dataset" -c credential.helper= push
