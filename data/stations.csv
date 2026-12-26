@@ -52,3 +52,10 @@ shin-aomori-sta,新青森駅,Shin-Aomori Station,tohoku,aomori,140.69348,40.8278
 shin-hakodate-hokuto-sta,新函館北斗駅,Shin-Hakodate-Hokuto Station,hokkaido,hakodate,140.64865,41.90463,北海道旅客鉄道,北海道新幹線
 sapporo-sta,札幌駅,Sapporo Station,hokkaido,sapporo,141.34999,43.06837,北海道旅客鉄道,函館線
 new-chitose-airport-sta,新千歳空港駅,New Chitose Airport Station,hokkaido,new-chitose-airport,141.68079,42.78754,北海道旅客鉄道,千歳線
+matsuyama-sta,松山駅,Matsuyama Station,chugoku-shikoku,matsuyama,132.75099,33.83988,四国旅客鉄道,予讃線
+kochi-sta,高知駅,Kochi Station,chugoku-shikoku,kochi,133.54326,33.56692,四国旅客鉄道,土讃線
+tokushima-sta,徳島駅,Tokushima Station,chugoku-shikoku,tokushima,134.5515,34.07451,四国旅客鉄道,高徳線
+morioka-sta,盛岡駅,Morioka Station,tohoku,morioka,141.13653,39.70155,東日本旅客鉄道,東北新幹線
+karuizawa-sta,軽井沢駅,Karuizawa Station,chubu,karuizawa,138.63492,36.3426,東日本旅客鉄道,北陸新幹線
+asahikawa-sta,旭川駅,Asahikawa Station,hokkaido,asahikawa,142.35792,43.76344,北海道旅客鉄道,函館線
+otaru-sta,小樽駅,Otaru Station,hokkaido,otaru,140.99368,43.19712,北海道旅客鉄道,函館線

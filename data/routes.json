@@ -4,7 +4,7 @@
     "url": "https://japantransporthub.com/japan-transport-map/",
     "licence": "CC BY 4.0 (JapanTransportHub original compilation: selection, IDs, names, corridor grouping)",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
+    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Island and village points: Wikidata (CC0). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
     "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
     "coordinateSource": {
       "name": "MLIT National Land Numerical Information, Railway (N02), 2025 edition",
@@ -20,9 +20,16 @@
       "processing": "Douglas-Peucker 0.02°, islets below threshold dropped except the Nansei islands.",
       "version": "5.1.1"
     },
+    "placePointSource": {
+      "name": "Wikidata, coordinate location (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0",
+      "checked": "2026-12-23",
+      "note": "Points for map places that have no railway station. Each is the general position of the island or village, never a pier, port, bus terminal or airport."
+    },
     "geometry": "Schematic: straight segments between stations. Not track geometry, not a timetable.",
     "dataCreated": "2026-12-12",
-    "dataChecked": "2026-12-17"
+    "dataChecked": "2026-12-23"
   },
   "routes": [
     {
@@ -121,6 +128,7 @@
       "stops": [
         "tokyo-sta",
         "sendai-sta",
+        "morioka-sta",
         "shin-aomori-sta"
       ],
       "guideId": null,
@@ -175,6 +183,7 @@
       ],
       "stops": [
         "tokyo-sta",
+        "karuizawa-sta",
         "nagano-sta",
         "toyama-sta",
         "kanazawa-sta",
@@ -569,6 +578,97 @@
         "kawaguchiko-sta"
       ],
       "guideId": "tokyo-to-kawaguchiko",
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "hakodate-line-north",
+      "kind": "regional",
+      "name": {
+        "ja": "函館線（小樽・札幌・旭川）",
+        "en": "Hakodate Line (Otaru–Sapporo–Asahikawa)"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "otaru-sta",
+        "sapporo-sta",
+        "asahikawa-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "seto-ohashi-line",
+      "kind": "regional",
+      "name": {
+        "ja": "瀬戸大橋線（岡山・高松）",
+        "en": "Seto-Ohashi Line (Okayama–Takamatsu)"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "okayama-sta",
+        "takamatsu-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "yosan-line",
+      "kind": "regional",
+      "name": {
+        "ja": "予讃線（高松・松山）",
+        "en": "Yosan Line (Takamatsu–Matsuyama)"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "takamatsu-sta",
+        "matsuyama-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "okayama-kochi",
+      "kind": "regional",
+      "name": {
+        "ja": "岡山・高知（特急南風）",
+        "en": "Okayama–Kochi limited express (Nanpu)"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "okayama-sta",
+        "kochi-sta"
+      ],
+      "guideId": null,
+      "status": "unverified-service-pattern",
+      "geometry": "schematic"
+    },
+    {
+      "id": "kotoku-line",
+      "kind": "regional",
+      "name": {
+        "ja": "高徳線（高松・徳島）",
+        "en": "Kotoku Line (Takamatsu–Tokushima)"
+      },
+      "modes": [
+        "rail"
+      ],
+      "stops": [
+        "takamatsu-sta",
+        "tokushima-sta"
+      ],
+      "guideId": null,
       "status": "unverified-service-pattern",
       "geometry": "schematic"
     },

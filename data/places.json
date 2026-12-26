@@ -4,7 +4,7 @@
     "url": "https://japantransporthub.com/japan-transport-map/",
     "licence": "CC BY 4.0 (JapanTransportHub original compilation: selection, IDs, names, corridor grouping)",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
+    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Island and village points: Wikidata (CC0). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
     "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
     "coordinateSource": {
       "name": "MLIT National Land Numerical Information, Railway (N02), 2025 edition",
@@ -20,9 +20,16 @@
       "processing": "Douglas-Peucker 0.02°, islets below threshold dropped except the Nansei islands.",
       "version": "5.1.1"
     },
+    "placePointSource": {
+      "name": "Wikidata, coordinate location (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0",
+      "checked": "2026-12-23",
+      "note": "Points for map places that have no railway station. Each is the general position of the island or village, never a pier, port, bus terminal or airport."
+    },
     "geometry": "Schematic: straight segments between stations. Not track geometry, not a timetable.",
     "dataCreated": "2026-12-12",
-    "dataChecked": "2026-12-17"
+    "dataChecked": "2026-12-23"
   },
   "places": [
     {
@@ -67,16 +74,16 @@
         "of": "representative station (N02)"
       },
       "coordinateTask": null,
-      "guideId": null,
+      "guideId": "green-expo-2027-yokohama",
       "guide": {
-        "en": null,
-        "fr": null,
-        "de": null,
-        "es": null,
-        "ja": null,
-        "ko": null,
-        "ru": null,
-        "zh": null
+        "en": "https://japantransporthub.com/green-expo-2027-yokohama/",
+        "fr": "https://japantransporthub.com/fr/green-expo-2027-yokohama/",
+        "de": "https://japantransporthub.com/de/green-expo-2027-yokohama/",
+        "es": "https://japantransporthub.com/es/green-expo-2027-yokohama/",
+        "ja": "https://japantransporthub.com/ja/green-expo-2027-yokohama/",
+        "ko": "https://japantransporthub.com/ko/green-expo-2027-yokohama/",
+        "ru": "https://japantransporthub.com/ru/green-expo-2027-yokohama/",
+        "zh": "https://japantransporthub.com/zh/green-expo-2027-yokohama/"
       }
     },
     {
@@ -1247,10 +1254,14 @@
         "ja": "屋久島",
         "en": "Yakushima"
       },
-      "region": null,
+      "region": "kyushu",
       "representativeStation": null,
-      "coordinates": null,
-      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "coordinates": {
+        "lon": 130.5286,
+        "lat": 30.3586,
+        "of": "general island or village position (Wikidata, CC0), not a pier or terminal"
+      },
+      "coordinateTask": null,
       "guideId": "kagoshima-to-yakushima",
       "guide": {
         "en": "https://japantransporthub.com/kagoshima-to-yakushima/",
@@ -1270,10 +1281,14 @@
         "ja": "直島",
         "en": "Naoshima"
       },
-      "region": null,
+      "region": "chugoku-shikoku",
       "representativeStation": null,
-      "coordinates": null,
-      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "coordinates": {
+        "lon": 133.9828,
+        "lat": 34.46,
+        "of": "general island or village position (Wikidata, CC0), not a pier or terminal"
+      },
+      "coordinateTask": null,
       "guideId": "naoshima-teshima-ferries",
       "guide": {
         "en": "https://japantransporthub.com/naoshima-teshima-ferries/",
@@ -1293,10 +1308,14 @@
         "ja": "豊島",
         "en": "Teshima"
       },
-      "region": null,
+      "region": "chugoku-shikoku",
       "representativeStation": null,
-      "coordinates": null,
-      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "coordinates": {
+        "lon": 134.0667,
+        "lat": 34.4833,
+        "of": "general island or village position (Wikidata, CC0), not a pier or terminal"
+      },
+      "coordinateTask": null,
       "guideId": "naoshima-teshima-ferries",
       "guide": {
         "en": "https://japantransporthub.com/naoshima-teshima-ferries/",
@@ -1316,10 +1335,14 @@
         "ja": "白川郷",
         "en": "Shirakawa-go"
       },
-      "region": null,
+      "region": "chubu",
       "representativeStation": null,
-      "coordinates": null,
-      "coordinateTask": "Source the Shirakawa-go bus terminal point from an official/open dataset with commercial-use terms (not C02); until then list only.",
+      "coordinates": {
+        "lon": 136.905,
+        "lat": 36.2567,
+        "of": "general island or village position (Wikidata, CC0), not a pier or terminal"
+      },
+      "coordinateTask": null,
       "guideId": "kanazawa-shirakawa-go-takayama",
       "guide": {
         "en": "https://japantransporthub.com/kanazawa-shirakawa-go-takayama/",
@@ -1339,10 +1362,14 @@
         "ja": "座間味島",
         "en": "Zamami Island"
       },
-      "region": null,
+      "region": "okinawa",
       "representativeStation": null,
-      "coordinates": null,
-      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "coordinates": {
+        "lon": 127.3075,
+        "lat": 26.2344,
+        "of": "general island or village position (Wikidata, CC0), not a pier or terminal"
+      },
+      "coordinateTask": null,
       "guideId": "okinawa-island-ferries",
       "guide": {
         "en": "https://japantransporthub.com/okinawa-island-ferries/",
@@ -1362,10 +1389,14 @@
         "ja": "渡嘉敷島",
         "en": "Tokashiki Island"
       },
-      "region": null,
+      "region": "okinawa",
       "representativeStation": null,
-      "coordinates": null,
-      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "coordinates": {
+        "lon": 127.3644,
+        "lat": 26.1978,
+        "of": "general island or village position (Wikidata, CC0), not a pier or terminal"
+      },
+      "coordinateTask": null,
       "guideId": "okinawa-island-ferries",
       "guide": {
         "en": "https://japantransporthub.com/okinawa-island-ferries/",
@@ -1385,10 +1416,203 @@
         "ja": "石垣島",
         "en": "Ishigaki Island"
       },
-      "region": null,
+      "region": "okinawa",
       "representativeStation": null,
-      "coordinates": null,
-      "coordinateTask": "Source an island anchor (airport point from MLIT C28, commercial use allowed, or the island port from an official port authority page with stated coordinates). C02 ports are non-commercial: never use them.",
+      "coordinates": {
+        "lon": 124.1936,
+        "lat": 24.4033,
+        "of": "general island or village position (Wikidata, CC0), not a pier or terminal"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "matsuyama",
+      "type": "City",
+      "name": {
+        "ja": "松山",
+        "en": "Matsuyama"
+      },
+      "region": "chugoku-shikoku",
+      "representativeStation": "matsuyama-sta",
+      "coordinates": {
+        "lon": 132.75099,
+        "lat": 33.83988,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "kochi",
+      "type": "City",
+      "name": {
+        "ja": "高知",
+        "en": "Kochi"
+      },
+      "region": "chugoku-shikoku",
+      "representativeStation": "kochi-sta",
+      "coordinates": {
+        "lon": 133.54326,
+        "lat": 33.56692,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "tokushima",
+      "type": "City",
+      "name": {
+        "ja": "徳島",
+        "en": "Tokushima"
+      },
+      "region": "chugoku-shikoku",
+      "representativeStation": "tokushima-sta",
+      "coordinates": {
+        "lon": 134.5515,
+        "lat": 34.07451,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "morioka",
+      "type": "City",
+      "name": {
+        "ja": "盛岡",
+        "en": "Morioka"
+      },
+      "region": "tohoku",
+      "representativeStation": "morioka-sta",
+      "coordinates": {
+        "lon": 141.13653,
+        "lat": 39.70155,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "karuizawa",
+      "type": "City",
+      "name": {
+        "ja": "軽井沢",
+        "en": "Karuizawa"
+      },
+      "region": "chubu",
+      "representativeStation": "karuizawa-sta",
+      "coordinates": {
+        "lon": 138.63492,
+        "lat": 36.3426,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "asahikawa",
+      "type": "City",
+      "name": {
+        "ja": "旭川",
+        "en": "Asahikawa"
+      },
+      "region": "hokkaido",
+      "representativeStation": "asahikawa-sta",
+      "coordinates": {
+        "lon": 142.35792,
+        "lat": 43.76344,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
+      "guideId": null,
+      "guide": {
+        "en": null,
+        "fr": null,
+        "de": null,
+        "es": null,
+        "ja": null,
+        "ko": null,
+        "ru": null,
+        "zh": null
+      }
+    },
+    {
+      "id": "otaru",
+      "type": "City",
+      "name": {
+        "ja": "小樽",
+        "en": "Otaru"
+      },
+      "region": "hokkaido",
+      "representativeStation": "otaru-sta",
+      "coordinates": {
+        "lon": 140.99368,
+        "lat": 43.19712,
+        "of": "representative station (N02)"
+      },
+      "coordinateTask": null,
       "guideId": null,
       "guide": {
         "en": null,

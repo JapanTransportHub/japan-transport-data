@@ -3,10 +3,10 @@ tokaido-shinkansen,national,東海道新幹線,Tokaido Shinkansen,shinkansen,tok
 sanyo-shinkansen,national,山陽新幹線,Sanyo Shinkansen,shinkansen,shin-osaka-sta > himeji-sta > okayama-sta > hiroshima-sta > shin-yamaguchi-sta > kokura-sta > hakata-sta,osaka-kyoto-to-hiroshima-miyajima,unverified-service-pattern
 kyushu-shinkansen,national,九州新幹線,Kyushu Shinkansen,shinkansen,hakata-sta > kumamoto-sta > kagoshima-chuo-sta,,unverified-service-pattern
 nishi-kyushu-shinkansen,national,西九州新幹線,Nishi-Kyushu Shinkansen,rail-and-shinkansen,hakata-sta > nagasaki-sta,,unverified-service-pattern
-tohoku-shinkansen,national,東北新幹線,Tohoku Shinkansen,shinkansen,tokyo-sta > sendai-sta > shin-aomori-sta,,unverified-service-pattern
+tohoku-shinkansen,national,東北新幹線,Tohoku Shinkansen,shinkansen,tokyo-sta > sendai-sta > morioka-sta > shin-aomori-sta,,unverified-service-pattern
 hokkaido-shinkansen,national,北海道新幹線,Hokkaido Shinkansen,shinkansen,shin-aomori-sta > shin-hakodate-hokuto-sta,,unverified-service-pattern
 hakodate-sapporo,national,函館・札幌（特急）,Hakodate–Sapporo limited express,rail,shin-hakodate-hokuto-sta > sapporo-sta,sapporo-to-hakodate,unverified-service-pattern
-hokuriku-shinkansen,national,北陸新幹線,Hokuriku Shinkansen,shinkansen,tokyo-sta > nagano-sta > toyama-sta > kanazawa-sta > tsuruga-sta,tokyo-osaka-to-kanazawa,unverified-service-pattern
+hokuriku-shinkansen,national,北陸新幹線,Hokuriku Shinkansen,shinkansen,tokyo-sta > karuizawa-sta > nagano-sta > toyama-sta > kanazawa-sta > tsuruga-sta,tokyo-osaka-to-kanazawa,unverified-service-pattern
 joetsu-shinkansen,national,上越新幹線,Joetsu Shinkansen,shinkansen,tokyo-sta > niigata-sta,,unverified-service-pattern
 tsuruga-kyoto,national,敦賀・京都大阪（特急）,Tsuruga–Kyoto/Osaka limited express,rail,tsuruga-sta > kyoto-sta > osaka-sta,tokyo-osaka-to-kanazawa,unverified-service-pattern
 chuo-fuji,regional,中央線・富士急行線,Chuo Line and Fujikyu Line,rail,shinjuku-sta > otsuki-sta > kawaguchiko-sta,tokyo-to-kawaguchiko,unverified-service-pattern
@@ -28,6 +28,11 @@ new-chitose-access,airport,新千歳空港アクセス,New Chitose Airport rail 
 kyoto-nara,regional,京都・奈良,Kyoto–Nara rail,rail,kyoto-sta > kintetsu-nara-sta,,unverified-service-pattern
 tokyo-kyoto-osaka-bus,regional,東京・京都大阪（高速バス）,Tokyo–Kyoto/Osaka highway bus,bus,shinjuku-sta > kyoto-sta > osaka-sta,tokyo-to-kyoto-osaka,unverified-service-pattern
 shinjuku-kawaguchiko-bus,regional,新宿・河口湖（高速バス）,Shinjuku–Kawaguchiko highway bus,bus,shinjuku-sta > kawaguchiko-sta,tokyo-to-kawaguchiko,unverified-service-pattern
+hakodate-line-north,regional,函館線（小樽・札幌・旭川）,Hakodate Line (Otaru–Sapporo–Asahikawa),rail,otaru-sta > sapporo-sta > asahikawa-sta,,unverified-service-pattern
+seto-ohashi-line,regional,瀬戸大橋線（岡山・高松）,Seto-Ohashi Line (Okayama–Takamatsu),rail,okayama-sta > takamatsu-sta,,unverified-service-pattern
+yosan-line,regional,予讃線（高松・松山）,Yosan Line (Takamatsu–Matsuyama),rail,takamatsu-sta > matsuyama-sta,,unverified-service-pattern
+okayama-kochi,regional,岡山・高知（特急南風）,Okayama–Kochi limited express (Nanpu),rail,okayama-sta > kochi-sta,,unverified-service-pattern
+kotoku-line,regional,高徳線（高松・徳島）,Kotoku Line (Takamatsu–Tokushima),rail,takamatsu-sta > tokushima-sta,,unverified-service-pattern
 osaka-beppu-ferry,ferry,大阪・別府航路（夜行）,Osaka–Beppu overnight ferry,ferry,osaka > beppu,osaka-to-beppu-ferry,unverified-service-pattern
 kagoshima-yakushima,ferry,鹿児島・屋久島,Kagoshima–Yakushima,ferry flight,kagoshima > yakushima,kagoshima-to-yakushima,unverified-service-pattern
 uno-takamatsu-naoshima,ferry,宇野・高松・直島,Uno/Takamatsu–Naoshima,ferry,uno > takamatsu > naoshima,naoshima-teshima-ferries,unverified-service-pattern

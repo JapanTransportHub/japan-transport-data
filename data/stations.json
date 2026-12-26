@@ -4,7 +4,7 @@
     "url": "https://japantransporthub.com/japan-transport-map/",
     "licence": "CC BY 4.0 (JapanTransportHub original compilation: selection, IDs, names, corridor grouping)",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
+    "thirdParty": "Station coordinates: MLIT N02 2025 (CC BY 4.0, attribution required). Island and village points: Wikidata (CC0). Coastline: Natural Earth (public domain). No MLIT C02 port data (non-commercial).",
     "attribution": "Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub",
     "coordinateSource": {
       "name": "MLIT National Land Numerical Information, Railway (N02), 2025 edition",
@@ -20,9 +20,16 @@
       "processing": "Douglas-Peucker 0.02°, islets below threshold dropped except the Nansei islands.",
       "version": "5.1.1"
     },
+    "placePointSource": {
+      "name": "Wikidata, coordinate location (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0",
+      "checked": "2026-12-23",
+      "note": "Points for map places that have no railway station. Each is the general position of the island or village, never a pier, port, bus terminal or airport."
+    },
     "geometry": "Schematic: straight segments between stations. Not track geometry, not a timetable.",
     "dataCreated": "2026-12-12",
-    "dataChecked": "2026-12-17"
+    "dataChecked": "2026-12-23"
   },
   "stations": [
     {
@@ -1030,6 +1037,139 @@
           "千歳線"
         ],
         "groupCode": "000357"
+      }
+    },
+    {
+      "id": "matsuyama-sta",
+      "name": {
+        "ja": "松山駅",
+        "en": "Matsuyama Station"
+      },
+      "region": "chugoku-shikoku",
+      "place": "matsuyama",
+      "lon": 132.75099,
+      "lat": 33.83988,
+      "n02": {
+        "name": "松山",
+        "operator": "四国旅客鉄道",
+        "lines": [
+          "予讃線"
+        ],
+        "groupCode": "008765"
+      }
+    },
+    {
+      "id": "kochi-sta",
+      "name": {
+        "ja": "高知駅",
+        "en": "Kochi Station"
+      },
+      "region": "chugoku-shikoku",
+      "place": "kochi",
+      "lon": 133.54326,
+      "lat": 33.56692,
+      "n02": {
+        "name": "高知",
+        "operator": "四国旅客鉄道",
+        "lines": [
+          "土讃線"
+        ],
+        "groupCode": "009095"
+      }
+    },
+    {
+      "id": "tokushima-sta",
+      "name": {
+        "ja": "徳島駅",
+        "en": "Tokushima Station"
+      },
+      "region": "chugoku-shikoku",
+      "place": "tokushima",
+      "lon": 134.5515,
+      "lat": 34.07451,
+      "n02": {
+        "name": "徳島",
+        "operator": "四国旅客鉄道",
+        "lines": [
+          "高徳線"
+        ],
+        "groupCode": "008493"
+      }
+    },
+    {
+      "id": "morioka-sta",
+      "name": {
+        "ja": "盛岡駅",
+        "en": "Morioka Station"
+      },
+      "region": "tohoku",
+      "place": "morioka",
+      "lon": 141.13653,
+      "lat": 39.70155,
+      "n02": {
+        "name": "盛岡",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "東北新幹線"
+        ],
+        "groupCode": "000792"
+      }
+    },
+    {
+      "id": "karuizawa-sta",
+      "name": {
+        "ja": "軽井沢駅",
+        "en": "Karuizawa Station"
+      },
+      "region": "chubu",
+      "place": "karuizawa",
+      "lon": 138.63492,
+      "lat": 36.3426,
+      "n02": {
+        "name": "軽井沢",
+        "operator": "東日本旅客鉄道",
+        "lines": [
+          "北陸新幹線"
+        ],
+        "groupCode": "002361"
+      }
+    },
+    {
+      "id": "asahikawa-sta",
+      "name": {
+        "ja": "旭川駅",
+        "en": "Asahikawa Station"
+      },
+      "region": "hokkaido",
+      "place": "asahikawa",
+      "lon": 142.35792,
+      "lat": 43.76344,
+      "n02": {
+        "name": "旭川",
+        "operator": "北海道旅客鉄道",
+        "lines": [
+          "函館線"
+        ],
+        "groupCode": "000095"
+      }
+    },
+    {
+      "id": "otaru-sta",
+      "name": {
+        "ja": "小樽駅",
+        "en": "Otaru Station"
+      },
+      "region": "hokkaido",
+      "place": "otaru",
+      "lon": 140.99368,
+      "lat": 43.19712,
+      "n02": {
+        "name": "小樽",
+        "operator": "北海道旅客鉄道",
+        "lines": [
+          "函館線"
+        ],
+        "groupCode": "000159"
       }
     }
   ]

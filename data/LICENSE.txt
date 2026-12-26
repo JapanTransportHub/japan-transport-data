@@ -6,6 +6,7 @@ Credit: JapanTransportHub, https://japantransporthub.com/japan-transport-map/
 
 Third-party material keeps its own terms:
 - Station coordinates: Source: National Land Numerical Information (Railway data), MLIT (国土数値情報（鉄道データ）国土交通省), processed by JapanTransportHub. Licence: CC BY 4.0. https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html
+- Island and village points: Wikidata, CC0 1.0. https://www.wikidata.org/
 - Coastline (SVG only): Natural Earth, public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/
 
 Lines are schematic connections between stations, not track geometry, timetables or service guarantees.
